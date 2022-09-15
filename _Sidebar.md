@@ -23,6 +23,7 @@
         * [gNOI-3.3: Supervisor Switchover](supervisor_switchover_test)
         * [gNOI-5.2: Traceroute Test](traceroute_test)
         * [TE-3.6: ACK in the Presence of Other Routes](ack_in_presence_other_routes)
+        * [TE-3.7: Base Hierarchical NHG Update](base_hierarchical_nhg_update)
         * [TE-3.1: Base Hierarchical Route Installation](base_hierarchical_route_installation_test)
         * [TE-4.1: Base Leader Election](base_leader_election_test)
         * [TE-5.1: gRIBI Get RPC](get_rpc_test)
