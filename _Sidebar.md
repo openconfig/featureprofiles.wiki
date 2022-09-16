@@ -4,7 +4,7 @@
         * [RT-1.4: BGP Graceful Restart](bgp_graceful_restart_test)
         * [RT-1.2: BGP Policy & Route Installation](route_installation_test)
         * [RT-1.5: BGP Prefix Limit](bgp_prefix_limit_test)
-        * [Local BGP Test](local_bgp_test)
+        * [RT-1.7: Local BGP Test](local_bgp_test)
         * [TE-11.1: Backup NHG: Single NH](backup_nhg_test)
         * [RT-1.1: Base BGP Session Parameters](base_bgp_session_parameters)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
@@ -42,5 +42,6 @@
         * [gNMI-1.4: Telemetry: Inventory](telemetry_inventory_test)
         * [gNMI-1.13: Telemetry: Optics Power and Bias Current](optics_power_and_bias_current_test)
         * [gNMI-1.1: cli Origin](cli_origin_test)
+        * [gNMI-1.12: Mixed OpenConfig/CLI Origin](mixed_oc_cli_origin_support_test)
         * [gNMI-1.8: Configuration Metadata-only Retrieve and Replace](annotation_test)
 
