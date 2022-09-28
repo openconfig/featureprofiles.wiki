@@ -10,6 +10,7 @@
         * [TE-8.2: Supervisor Failure](supervisor_failure)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
+        * [P4RT-3.1: Google Discovery Protocol: PacketIn](google_discovery_protocol_packetin_test)
         * [P4RT-3.2: Google Discovery Protocol: PacketOut](google_discovery_protocol_packetout_test)
         * [gNMI-1.14: Telemetry: Optics Thresholds](optics_thresholds_test)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
