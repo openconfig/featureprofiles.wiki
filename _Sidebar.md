@@ -32,6 +32,7 @@
         * [TE-5.1: gRIBI Get RPC](get_rpc_test)
         * [TE-14.1: gRIBI Scaling](gribi_scaling)
         * [TE-15.1: gRIBI Compliance](gribigo_compliance_test)
+        * [TE-3.3: Hierarchical weight resolution](hierarchical_weight_resolution_test)
         * [TE-2.1: gRIBI IPv4 Entry](ipv4_entry_test)
         * [TE-4.2: Leader Failover](leader_failover_test)
         * [TE-3.5: Ordering: ACK Received](ordering_ack_test)
