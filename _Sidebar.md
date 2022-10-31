@@ -13,6 +13,7 @@
         * [P4RT-3.1: Google Discovery Protocol: PacketIn](google_discovery_protocol_packetin_test)
         * [P4RT-3.2: Google Discovery Protocol: PacketOut](google_discovery_protocol_packetout_test)
         * [gNMI-1.14: Telemetry: Optics Thresholds](optics_thresholds_test)
+        * [RT-3.1: Policy based VRF selection](base_vrf_selection)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
         * [dp-1.4: QoS Interface Output Queue Counters](qos_output_queue_counters_test)
         * [gNMI-1.10: Telemetry: Basic Check](telemetry_basic_check_test)
