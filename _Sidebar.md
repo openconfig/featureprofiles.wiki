@@ -20,6 +20,7 @@
         * [gNMI-1.11: Telemetry: Interface Packet Counters](telemetry_interface_packet_counters_test)
         * [gNMI-1.5: Telemetry: Port Speed Test](telemetry_port_speed_test)
         * [gNOI-4.1: Software Upgrade](osinstall)
+        * [gNOI-2.1: Packet-based Link Qualification](packet_link_qualification_test)
         * [gNOI-3.4: Chassis Reboot Status and Reboot Cancellation](chassis_reboot_status_and_cancel_test)
         * [gNOI-3.1: Complete Chassis Reboot](complete_chassis_reboot)
         * [gNOI-3.2: Per-Component Reboot](per_component_reboot_test)
