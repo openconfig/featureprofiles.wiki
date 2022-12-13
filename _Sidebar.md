@@ -10,6 +10,7 @@
         * [TE-8.1: DUT Daemon Failure](dut_daemon_failure)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
+        * [P4RT-1.1: Base P4RT Functionality](base_p4rt)
         * [P4RT-3.1: Google Discovery Protocol: PacketIn](google_discovery_protocol_packetin_test)
         * [P4RT-3.2: Google Discovery Protocol: PacketOut](google_discovery_protocol_packetout_test)
         * [P4RT-5.2: Traceroute Packetout](traceroute_packetout_test)
