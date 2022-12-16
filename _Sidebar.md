@@ -53,6 +53,7 @@
         * [RT-6.1: Core LLDP TLV Population](core_lldp_tlv_population_test)
         * [gNMI-1.4: Telemetry: Inventory](telemetry_inventory_test)
         * [gNMI-1.13: Telemetry: Optics Power and Bias Current](optics_power_and_bias_current_test)
+        * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
         * [gNMI-1.1: cli Origin](cli_origin_test)
         * [gNMI-1.12: Mixed OpenConfig/CLI Origin](mixed_oc_cli_origin_support_test)
