@@ -58,6 +58,7 @@
         * [DP-1.7: One strict priority queue traffic test](one_sp_queue_traffic_test)
         * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
+        * [DP-1.8: Two strict priority queue traffic test](two_sp_queue_traffic_test)
         * [gNMI-1.1: cli Origin](cli_origin_test)
         * [gNMI-1.12: Mixed OpenConfig/CLI Origin](mixed_oc_cli_origin_support_test)
         * [gNMI-1.8: Configuration Metadata-only Retrieve and Replace](annotation_test)
