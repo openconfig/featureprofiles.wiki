@@ -60,6 +60,7 @@
         * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
         * [DP-1.8: Two strict priority queue traffic test](two_sp_queue_traffic_test)
+        * [DP-1.9: WRR traffic test](wrr_traffic_test)
         * [DP-1.13: DSCP and ECN bits are copied over during IPinIP encap and decap](dscp_ecn_encap_decap_test)
         * [DP-1.12: ECN enabled traffic test](ecn_enabled_traffic_test)
         * [gNMI-1.1: cli Origin](cli_origin_test)
