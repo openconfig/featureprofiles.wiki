@@ -59,6 +59,7 @@
         * [gNMI-1.4: Telemetry: Inventory](telemetry_inventory_test)
         * [gNMI-1.13: Telemetry: Optics Power and Bias Current](optics_power_and_bias_current_test)
         * [DP-1.11: Bursty traffic test](bursty_traffic_test)
+        * [DP-1.10: Mixed strict priority and WRR traffic test](mixed_sp_wrr_traffic_test)
         * [DP-1.7: One strict priority queue traffic test](one_sp_queue_traffic_test)
         * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
