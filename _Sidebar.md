@@ -17,6 +17,7 @@
         * [P4RT-7.2: LLDP: PacketOut](lldp_packetout_test)
         * [P4RT-5.1: Traceroute: PacketIn](traceroute_packetin_test)
         * [P4RT-5.2: Traceroute Packetout](traceroute_packetout_test)
+        * [P4RT-2.1: P4RT Election](p4rt_election)
         * [gNMI-1.14: Telemetry: Optics Thresholds](optics_thresholds_test)
         * [RT-3.1: Policy based VRF selection](base_vrf_selection)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
