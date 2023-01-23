@@ -24,7 +24,7 @@
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
         * [DP-1.10: Mixed strict priority and WRR traffic test](mixed_sp_wrr_traffic_test)
         * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
-        * [dp-1.4: QoS Interface Output Queue Counters](qos_output_queue_counters_test)
+        * [DP-1.4: QoS Interface Output Queue Counters](qos_output_queue_counters_test)
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
         * [gNMI-1.10: Telemetry: Basic Check](telemetry_basic_check_test)
         * [gNMI-1.11: Telemetry: Interface Packet Counters](telemetry_interface_packet_counters_test)
