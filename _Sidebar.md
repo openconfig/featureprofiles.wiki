@@ -23,6 +23,7 @@
         * [RT-3.1: Policy based VRF selection](base_vrf_selection)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
         * [DP-1.10: Mixed strict priority and WRR traffic test](mixed_sp_wrr_traffic_test)
+        * [DP-1.7: One strict priority queue traffic test](one_sp_queue_traffic_test)
         * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
         * [DP-1.4: QoS Interface Output Queue Counters](qos_output_queue_counters_test)
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
