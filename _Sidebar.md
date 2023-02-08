@@ -27,6 +27,7 @@
         * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
         * [DP-1.4: QoS Interface Output Queue Counters](qos_output_queue_counters_test)
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
+        * [DP-1.8: Two strict priority queue traffic test](two_sp_queue_traffic_test)
         * [gNMI-1.10: Telemetry: Basic Check](telemetry_basic_check_test)
         * [gNMI-1.11: Telemetry: Interface Packet Counters](telemetry_interface_packet_counters_test)
         * [gNMI-1.5: Telemetry: Port Speed Test](telemetry_port_speed_test)
