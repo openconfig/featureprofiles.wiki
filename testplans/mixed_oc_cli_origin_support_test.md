@@ -2,56 +2,51 @@
 
 ## Summary
 
-Ensure that both CLI and OC configuration can be pushed to the device at the
-same time.
+Ensure that both CLI and OC configuration can be pushed to the device within the
+same `SetRequest`, with the CLI as a `replace` operation and the OC as an
+`update` operation.
+
+e.g. QoS
+
+```textproto
+SetRequest:
+prefix:  {
+  target:  "device-name"
+}
+replace:  {
+  path:  {
+    origin:  "cli"
+  }
+  val:  {
+    ascii_val:  "! comment\nusername admin role network-admin secret 3 foobarbaz\nusername foo privilege 23 role network-admin secret 4 tuesday\n!\nend\n"
+  }
+}
+update:  {
+  path:  {
+    origin:  "openconfig"
+    elem:  {
+      name:  "qos"
+    }
+  }
+  val:  {
+    json_ietf_val:  "{\n  \"openconfig-qos:forwarding-groups\": {\n    \"forwarding-group\": [\n      {\n        \"config\": {\n          \"name\": \"target-group-BE0\",\n          \"output-queue\": \"BE0\"\n        },\n        \"name\": \"target-group-BE0\"\n      }\n    ]\n  },\n  \"openconfig-qos:queues\": {\n    \"queue\": [\n      {\n        \"config\": {\n          \"name\": \"BE0\"\n        },\n        \"name\": \"BE0\"\n      }\n    ]\n  }\n}"
+  }
+}
+```
 
 ## Procedure
 
-Note: this test is intended to cover only the case of pushing some configuration
-along with OC paths - since it is unknown what CLI configuration would be
-required in the emergency case that is covered by this requirement.
+1.  Make sure QoS queue under test is not already set.
+2.  Retrieve current running-config.
+3.  Send mixed-origin SetRequest.
+4.  Verify QoS queue configuration has been accepted by the target.
 
-*   Push non-overlapping mixed SetRequest specifying CLI for DUT port-1 and
-    OpenConfig for DUT port-2.
+## Config Parameter Coverage
 
-    *   `origin: "cli"` containing vendor configuration.
+*   origin: "cli"
+*   /qos/forwarding-groups/forwarding-group/config/output-queue
+*   /qos/queues/queue/config/name
 
-        ```
-        interface <DUT port-1>
-          description foo1
-        ```
+## Telemetry Parameter Coverage
 
-    *   `origin: ""` (openconfig, default origin) setting the DUT port-2 string
-        value at `/interfaces/interface/config/description` to `"foo2"`.
-
-*   Validate the DUT port-1 and DUT port-2 descriptions through telemetry.
-
-*   Push overlapping mixed SetRequest specifying CLI before OpenConfig for DUT
-    port-1.
-
-    *   `origin: "cli"` containing vendor configuration.
-
-        ```
-        interface <DUT port-1>
-          description from cli
-        ```
-
-    *   `origin: ""` (openconfig, default origin) setting the DUT port-1 string
-        value at `/interfaces/interface/config/description` to `"from oc"`.
-
-*   Validate that DUT port-1 description is `"from oc"`.
-
-*   Push overlapping mixed SetRequest specifying OpenConfig before CLI for
-    DUT port-1.
-
-    *   `origin: ""` (openconfig, default origin) setting the DUT port-1 string
-        value at `/interfaces/interface/config/description` to `"from oc"`.
-
-    *   `origin: "cli"` containing vendor configuration.
-
-        ```
-        interface <DUT port-1>
-          description from cli
-        ```
-
-*   Validate that DUT port-1 description is `"from cli"`.
+*   None
