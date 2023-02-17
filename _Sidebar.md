@@ -9,6 +9,7 @@
         * [RT-1.1: Base BGP Session Parameters](base_bgp_session_parameters)
         * [TE-11.3: Backup NHG: Actions](backup_nhg_action)
         * [TE-8.1: DUT Daemon Failure](dut_daemon_failure)
+        * [TE-1.2: My Station MAC](my_station_mac_test)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
         * [P4RT-1.1: Base P4RT Functionality](base_p4rt)
