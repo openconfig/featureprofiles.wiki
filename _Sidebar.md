@@ -30,6 +30,7 @@
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
         * [DP-1.8: Two strict priority queue traffic test](two_sp_queue_traffic_test)
         * [DP-1.9: WRR traffic test](wrr_traffic_test)
+        * [gNMI-1.3: Benchmarking: Drained Configuration Convergence Time](drained_configuration_convergence_time)
         * [gNMI-1.2: Benchmarking: Full Configuration Replace](full_configuration_replace_test)
         * [gNMI-1.12: Mixed OpenConfig/CLI Origin](mixed_oc_cli_origin_support_test)
         * [gNMI-1.10: Telemetry: Basic Check](telemetry_basic_check_test)
