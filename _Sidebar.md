@@ -24,6 +24,7 @@
         * [gNMI-1.14: Telemetry: Optics Thresholds](optics_thresholds_test)
         * [RT-3.1: Policy based VRF selection](base_vrf_selection)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
+        * [DP-1.11: Bursty traffic test](bursty_traffic_test)
         * [DP-1.10: Mixed strict priority and WRR traffic test](mixed_sp_wrr_traffic_test)
         * [DP-1.7: One strict priority queue traffic test](one_sp_queue_traffic_test)
         * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
