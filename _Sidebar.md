@@ -63,6 +63,7 @@
         * [TE-6.1: Route Removal via Flush](route_removal_via_flush_test)
         * [TE-8.2: Supervisor Failure](supervisor_failure_test)
         * [TE-3.2: Traffic Balancing According to Weights](weighted_balancing_test)
+        * [RT-5.4: Aggregate Forwarding Viable](aggregate_forwarding_viable_test)
         * [RT-5.2: Aggregate Interfaces](aggregate_test)
         * [RT-5.3: Aggregate Balancing](balancing_test)
         * [RT-5.1: Singleton Interface](singleton_test)
