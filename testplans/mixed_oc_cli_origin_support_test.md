@@ -3,10 +3,31 @@
 ## Summary
 
 Ensure that both CLI and OC configuration can be pushed to the device within the
-same `SetRequest`, with the CLI as a `replace` operation and the OC as an
-`update` operation.
+same `SetRequest`, with OC config as a `replace` operation and the CLI as an
+`update` operation. Note that this implies stale CLI config may remain after the
+`SetRequest` operation.
 
-e.g. QoS
+## Procedure
+
+1.  Delete the `TEST` queue in OpenConfig in case it is still there, and check
+    that it is no longer present.
+2.  Retrieve currently-running OpenConfig and CLI configs.
+3.  Validate that device can accept root replace of current OC config without
+    any changes (currently skipped).
+4.  Construct and send mixed-origin SetRequest.
+    1.  CLI configuration consists of the below example, where a name is given
+        to a traffic class and a queue.
+    2.  Modify currently-running OpenConfig to create the queue and traffic
+        classes as per named via CLI, and map the queue to the traffic class.
+5.  Verify QoS queue and traffic class configuration has been accepted by the
+    target.
+6.  Repeat above steps, but replacing on the `/qos` path instead of at root
+    level (root-level test currently skipped).
+
+The configuration used in this test is a QoS configuration wherein the
+OpenConfig configuration depends on the CLI configuration:
+
+Arista Example:
 
 ```textproto
 SetRequest:
@@ -15,31 +36,23 @@ prefix:  {
 }
 replace:  {
   path:  {
-    origin:  "cli"
+    origin:  "openconfig"
   }
   val:  {
-    ascii_val:  "! comment\nusername admin role network-admin secret 3 foobarbaz\nusername foo privilege 23 role network-admin secret 4 tuesday\n!\nend\n"
+    json_ietf_val:  "{\n  full config omitted \n}"
   }
 }
 update:  {
   path:  {
-    origin:  "openconfig"
-    elem:  {
-      name:  "qos"
-    }
+    origin:  "cli"
   }
   val:  {
-    json_ietf_val:  "{\n  \"openconfig-qos:forwarding-groups\": {\n    \"forwarding-group\": [\n      {\n        \"config\": {\n          \"name\": \"target-group-BE0\",\n          \"output-queue\": \"BE0\"\n        },\n        \"name\": \"target-group-BE0\"\n      }\n    ]\n  },\n  \"openconfig-qos:queues\": {\n    \"queue\": [\n      {\n        \"config\": {\n          \"name\": \"BE0\"\n        },\n        \"name\": \"BE0\"\n      }\n    ]\n  }\n}"
+    ascii_val:  "qos traffic-class 0 name target-group-TEST\nqos tx-queue 0 name TEST"
   }
 }
 ```
 
-## Procedure
-
-1.  Make sure QoS queue under test is not already set.
-2.  Retrieve current running-config.
-3.  Send mixed-origin SetRequest.
-4.  Verify QoS queue configuration has been accepted by the target.
+TODO: Support other vendor CLIs and place examples here.
 
 ## Config Parameter Coverage
 
