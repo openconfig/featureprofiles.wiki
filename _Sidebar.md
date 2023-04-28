@@ -27,7 +27,6 @@
         * [RT-3.1: Policy based VRF selection](base_vrf_selection)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
         * [DP-1.14: QoS basic test](qos_basic_test)
-        * [DP-1.9: WRR traffic test](wrr_traffic_test)
         * [gNMI-1.3: Benchmarking: Drained Configuration Convergence Time](drained_configuration_convergence_time)
         * [gNMI-1.2: Benchmarking: Full Configuration Replace](full_configuration_replace_test)
         * [gNMI-1.10: Telemetry: Basic Check](telemetry_basic_check_test)
