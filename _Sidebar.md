@@ -59,6 +59,7 @@
         * [RT-5.4: Aggregate Forwarding Viable](aggregate_forwarding_viable_test)
         * [RT-5.2: Aggregate Interfaces](aggregate_test)
         * [RT-5.3: Aggregate Balancing](balancing_test)
+        * [RT-5.6: Interface Loopback mode](loopback_aggregate_test)
         * [RT-5.1: Singleton Interface](singleton_test)
         * [TE-1.1: Static ARP](static_arp_test)
         * [RT-6.1: Core LLDP TLV Population](core_lldp_tlv_population_test)
