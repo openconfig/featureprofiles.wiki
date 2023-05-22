@@ -83,6 +83,6 @@
         * [gNMI-1.9: Get requests](system_gnmi_get_test)
         * [gNMI-1.8: Configuration Metadata-only Retrieve and Replace](annotation_test)
         * [gNMI-1.15: Set Requests](gnmi_set_test)
-        * [OC-26.1: NTP in Management Network Instance](system_ntp_test)
+        * [OC-26.1: Network Time Protocol (NTP)](system_ntp_test)
         * [OC-1.1: System Configuration](system_base_test)
 
