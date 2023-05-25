@@ -35,7 +35,7 @@
         * [gNOI-2.1: Packet-based Link Qualification](packet_link_qualification_test)
         * [gNOI-3.4: Chassis Reboot Status and Reboot Cancellation](chassis_reboot_status_and_cancel_test)
         * [gNOI-3.1: Complete Chassis Reboot](complete_chassis_reboot)
-        * [gNOI-3.5: Copying Debug Files](copying_debug_files_test)
+        * [gNOI-5.3: Copying Debug Files](copying_debug_files_test)
         * [gNOI-3.2: Per-Component Reboot](per_component_reboot_test)
         * [gNOI-5.1: Ping Test](ping_test)
         * [gNOI-3.3: Supervisor Switchover](supervisor_switchover_test)
