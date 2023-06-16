@@ -7,6 +7,7 @@
         * [RT-1.7: Local BGP Test](local_bgp_test)
         * [TE-11.1: Backup NHG: Single NH](backup_nhg_test)
         * [RT-1.1: Base BGP Session Parameters](base_bgp_session_parameters)
+        * [RT-1.12: BGP always compare MED](bgp_always_compare_med)
         * [TE-11.3: Backup NHG: Actions](backup_nhg_action)
         * [TE-8.1: DUT Daemon Failure](dut_daemon_failure)
         * [TE-13.1: gRIBI route ADD during Failover](route_addition_during_failover_test)
