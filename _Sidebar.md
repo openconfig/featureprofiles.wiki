@@ -81,6 +81,7 @@
         * [DP-1.12: ECN enabled traffic test](ecn_enabled_traffic_test)
         * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
+        * [gNSI Authz Tests](tests)
         * [gNMI-1.1: cli Origin](cli_origin_test)
         * [gNMI-1.12: Mixed OpenConfig/CLI Origin](mixed_oc_cli_origin_support_test)
         * [gNMI-1.9: Get requests](system_gnmi_get_test)
