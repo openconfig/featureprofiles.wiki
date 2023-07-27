@@ -32,6 +32,7 @@
         * [gNOI-5.1: Ping Test](ping_test)
         * [gNOI-5.2: Traceroute Test](traceroute_test)
         * [gNOI-5.3: Copying Debug Files](copying_debug_files_test)
+        * [gNOI-6.1: Factory Reset](factory_reset_test)
         * [OC-1.1: System Configuration](system_base_test)
         * [OC-1.2: Default Address Families](defaults_test)
         * [OC-26.1: Network Time Protocol (NTP)](system_ntp_test)
