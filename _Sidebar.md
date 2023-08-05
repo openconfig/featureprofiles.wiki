@@ -9,6 +9,7 @@
         * [DP-1.10: Mixed strict priority and WRR traffic test](mixed_sp_wrr_traffic_test)
         * [DP-1.11: Bursty traffic test](bursty_traffic_test)
         * [DP-1.14: QoS basic test](qos_basic_test)
+        * [example-0.1: Topology Test](topology_test)
         * [FP-1.1: Power admin DOWN/UP Test](power_admin_down_up_test)
         * [gNMI-1.1: cli Origin](cli_origin_test)
         * [gNMI-1.2: Benchmarking: Full Configuration Replace](full_configuration_replace_test)
