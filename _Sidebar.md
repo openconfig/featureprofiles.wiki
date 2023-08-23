@@ -62,6 +62,7 @@
         * [RT-1.20: BGP 2-Byte and 4-Byte ASN support with policy](bgp_2byte_4byte_asn_policy_test)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
+        * [RT-2.7: IS-IS Passive is enabled at interface level](isis_interface_passive_test)
         * [RT-2.10: IS-IS change LSP lifetime](isis_change_lsp_lifetime_test)
         * [RT-3.1: Policy based VRF selection](base_vrf_selection)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
