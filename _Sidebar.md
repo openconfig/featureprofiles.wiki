@@ -64,6 +64,7 @@
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
         * [RT-2.7: IS-IS Passive is enabled at interface level](isis_interface_passive_test)
         * [RT-2.8: IS-IS  metric style wide not enabled](isis_metric_style_wide_not_enabled_test)
+        * [RT-2.9: IS-IS  metric style wide enabled](isis_metric_style_wide_enabled_test)
         * [RT-2.10: IS-IS change LSP lifetime](isis_change_lsp_lifetime_test)
         * [RT-3.1: Policy based VRF selection](base_vrf_selection)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
