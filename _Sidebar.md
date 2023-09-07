@@ -63,6 +63,7 @@
         * [RT-1.20: BGP 2-Byte and 4-Byte ASN support with policy](bgp_2byte_4byte_asn_policy_test)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
+        * [RT-2.6: IS-IS Hello-Padding  enabled at interface level](isis_interface_hello_padding_enable_test)
         * [RT-2.7: IS-IS Passive is enabled at interface level](isis_interface_passive_test)
         * [RT-2.8: IS-IS  metric style wide not enabled](isis_metric_style_wide_not_enabled_test)
         * [RT-2.9: IS-IS  metric style wide enabled](isis_metric_style_wide_enabled_test)
