@@ -98,6 +98,7 @@
         * [TE-8.1: DUT Daemon Failure](dut_daemon_failure)
         * [TE-8.2: Supervisor Failure](supervisor_failure_test)
         * [TE-9: gRIBI MPLS Compliance](mpls_compliance)
+        * [TE-10: gRIBI MPLS Forwarding](mpls_forwarding)
         * [TE-11.1: Backup NHG: Single NH](backup_nhg_test)
         * [TE-11.2: Backup NHG: Multiple NH](backup_nhg_multiple_nh_test)
         * [TE-11.3: Backup NHG: Actions](backup_nhg_action)
