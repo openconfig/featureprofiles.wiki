@@ -21,7 +21,7 @@
         * [gNMI-1.10: Telemetry: Basic Check](telemetry_basic_check_test)
         * [gNMI-1.11: Telemetry: Interface Packet Counters](telemetry_interface_packet_counters_test)
         * [gNMI-1.12: Mixed OpenConfig/CLI Origin](mixed_oc_cli_origin_support_test)
-        * [gNMI-1.13: Telemetry: Optics Power and Bias Current](optics_power_and_bias_current_test)
+        * [gNMI-1.13: Optics Telemetry, Instant, threshold, and miscellaneous static info](optics_power_and_bias_current_test)
         * [gNMI-1.14: fabric redundancy test](fabric_redundancy_test)
         * [gNMI-1.14: Telemetry: Optics Thresholds](optics_thresholds_test)
         * [gNMI-1.15: Set Requests](gnmi_set_test)
