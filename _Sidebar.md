@@ -97,6 +97,7 @@
         * [TE-6.2: Route Removal In Non Default VRF](route_removal_non_default_vrf_test)
         * [TE-8.1: DUT Daemon Failure](dut_daemon_failure)
         * [TE-8.2: Supervisor Failure](supervisor_failure_test)
+        * [TE-9.1: FIB FAILURE DUE TO HARDWARE RESOURCE EXHAUST](fib_failed_due_to_hw_res_exhaust_test)
         * [TE-9: gRIBI MPLS Compliance](mpls_compliance)
         * [TE-10: gRIBI MPLS Forwarding](mpls_forwarding)
         * [TE-11.1: Backup NHG: Single NH](backup_nhg_test)
