@@ -109,5 +109,6 @@
         * [TE-13.2: gRIBI route DELETE during Failover](route_removal_during_failover_test)
         * [TE-14.1: gRIBI Scaling](gribi_scaling)
         * [TE-15.1: gRIBI Compliance](gribigo_compliance_test)
+        * [TR-6.1: Remote Syslog feature config](otg_tests)
         * [TUN-1.9: GRE inner packet DSCP](tunnel_acl_based_test)
 
