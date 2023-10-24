@@ -110,5 +110,6 @@
         * [TE-14.1: gRIBI Scaling](gribi_scaling)
         * [TE-15.1: gRIBI Compliance](gribigo_compliance_test)
         * [TR-6.1: Remote Syslog feature config](otg_tests)
+        * [TUN-1.4: Interface based IPv6 GRE Encapsulation](tunnel_interface_based_ipv6_gre_encapsulation_test)
         * [TUN-1.9: GRE inner packet DSCP](tunnel_acl_based_test)
 
