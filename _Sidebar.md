@@ -37,6 +37,7 @@
         * [gNOI-5.3: Copying Debug Files](copying_debug_files_test)
         * [gNOI-6.1: Factory Reset](factory_reset_test)
         * [Health-1.1: Generic Health Check](system_generic_health_check)
+        * [MTU-1.3: Large IP Packet Transmission](large_ip_packet_transmission)
         * [OC-1.2: Default Address Families](defaults_test)
         * [OC-26.1: Network Time Protocol (NTP)](system_ntp_test)
         * [P4RT-1.1: Base P4RT Functionality](base_p4rt)
