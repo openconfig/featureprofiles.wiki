@@ -52,6 +52,7 @@
         * [P4RT-7.1: LLDP: PacketIn](lldp_packetin_test)
         * [P4RT-7.2: LLDP: PacketOut](lldp_packetout_test)
         * [Replay-1.0: Record/replay presession test](presession_test)
+        * [Replay-1.1: Record/replay diff command trees test](diff_command_trees)
         * [RT-1.1: Base BGP Session Parameters](base_bgp_session_parameters)
         * [RT-1.2: BGP Policy & Route Installation](route_installation_test)
         * [RT-1.3: BGP Route Propagation](route_propagation_test)
