@@ -90,6 +90,7 @@
         * [TE-1.1: Static ARP](static_arp_test)
         * [TE-1.2: My Station MAC](my_station_mac_test)
         * [TE-2.1: gRIBI IPv4 Entry](ipv4_entry_test)
+        * [TE-2.2: gRIBI IPv4 Entry With Aggregate Ports](ipv4_entry_with_aggregate_ports_test)
         * [TE-3.1: Base Hierarchical Route Installation](base_hierarchical_route_installation_test)
         * [TE-3.2: Traffic Balancing According to Weights](weighted_balancing_test)
         * [TE-3.3: Hierarchical weight resolution](hierarchical_weight_resolution_test)
