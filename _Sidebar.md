@@ -26,6 +26,7 @@
         * [gNMI-1.15: Set Requests](gnmi_set_test)
         * [gNMI-1.16: fabric redundancy test](fabric_redundancy_test)
         * [gNMI-1.17: Controller Card redundancy test](controller_card_redundancy_test)
+        * [gNMI-1.19: ConfigPush after Control Card switchover](SetRequest_controll_card_switchover)
         * [gNOI-2.1: Packet-based Link Qualification](packet_link_qualification_test)
         * [gNOI-3.1: Complete Chassis Reboot](complete_chassis_reboot)
         * [gNOI-3.2: Per-Component Reboot](per_component_reboot_test)
