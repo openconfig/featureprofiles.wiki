@@ -1,5 +1,6 @@
 * [Home](Home)
     * Test Plans
+        * [Authz: General Authz (1-4) tests](authz)
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
         * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
         * [DP-1.4: QoS Interface Output Queue Counters](qos_output_queue_counters_test)
