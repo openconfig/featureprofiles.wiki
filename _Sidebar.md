@@ -27,6 +27,7 @@
         * [gNMI-1.15: Set Requests](gnmi_set_test)
         * [gNMI-1.16: fabric redundancy test](fabric_redundancy_test)
         * [gNMI-1.17: Controller Card redundancy test](controller_card_redundancy_test)
+        * [gNMI-1.18: gNMI subscribe with sample mode for backplane capacity counters](sampled_backplane_capacity_counters_test)
         * [gNMI-1.19: ConfigPush after Control Card switchover](SetRequest_controll_card_switchover)
         * [gNMI-1.20: Telemetry: Optics Thresholds](optics_thresholds_test)
         * [gNOI-2.1: Packet-based Link Qualification](packet_link_qualification_test)
