@@ -89,6 +89,7 @@
         * [RT-5.4: Aggregate Forwarding Viable](aggregate_forwarding_viable_test)
         * [RT-5.6: Interface Loopback mode](interface_loopback_aggregate)
         * [RT-6.1: Core LLDP TLV Population](core_lldp_tlv_population_test)
+        * [RT-7: BGP default policies](default_policies_test)
         * [SEC-3.1: Authentication](tls_authentication_over_grpc_test)
         * [SFLOW-1: sFlow Configuration and Sampling](sflow_base_test)
         * [System-1: System testing](system_base_test)
