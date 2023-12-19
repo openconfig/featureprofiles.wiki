@@ -83,6 +83,7 @@
         * [RT-2.12: IS-IS Drain Test](isis_drain_test)
         * [RT-3.1: Policy based VRF selection](base_vrf_selection)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
+        * [RT-4.10: AFTs Route Summary](route_summary_counters_test)
         * [RT-5.1: Singleton Interface](singleton_test)
         * [RT-5.2: Aggregate Interfaces](aggregate_test)
         * [RT-5.3: Aggregate Balancing](balancing_test)
