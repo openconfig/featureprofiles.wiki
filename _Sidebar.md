@@ -72,6 +72,7 @@
         * [RT-1.21: BGP TCP MSS and PMTUD](bgp_tcp_mss_path_mtu)
         * [RT-1.23: BGP AFI SAFI OC DEFAULTS](bgp_afi_safi_defaults)
         * [RT-1.24: BGP 2-Byte and 4-Byte ASN support with policy](bgp_2byte_4byte_asn_policy_test)
+        * [RT-1.26: Basic static route support](basic_static_route_support_test)
         * [RT-1.51: BGP multipath ECMP](bgp_multipath_ecmp_test)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
