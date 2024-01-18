@@ -95,6 +95,7 @@
         * [RT-5.8: IPv6 Link Local](ipv6_link_local_test)
         * [RT-6.1: Core LLDP TLV Population](core_lldp_tlv_population_test)
         * [RT-7: BGP default policies](default_policies_test)
+        * [RT-9: Disable IPv6 ND Router Arvetisment](disable_ipv6_nd_ra_test)
         * [SEC-3.1: Authentication](tls_authentication_over_grpc_test)
         * [SFLOW-1: sFlow Configuration and Sampling](sflow_base_test)
         * [System-1: System testing](system_base_test)
