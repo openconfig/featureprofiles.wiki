@@ -143,6 +143,7 @@
         * [TE-16.2: encapsulation FRR scenarios](encap_frr)
         * [TE-17.1: VRF selection policy driven TE](vrf_policy_driven_te)
         * [TR-6.1: Remote Syslog feature config](otg_tests)
+        * [TRANSCEIVER-8: Telemetry: 400ZR Optics module temperature streaming.](zr_temperature_test)
         * [TUN-1.4: Interface based IPv6 GRE Encapsulation](tunnel_interface_based_ipv6_gre_encapsulation_test)
         * [TUN-1.9: GRE inner packet DSCP](tunnel_acl_based_test)
 
