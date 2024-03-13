@@ -146,6 +146,7 @@
         * [TE-17.1: VRF selection policy driven TE](vrf_policy_driven_te)
         * [TR-6.1: Remote Syslog feature config](otg_tests)
         * [TRANSCEIVER-5: Configuration: 400ZR channel frequency, output TX launch power and operational mode setting.](zr_tunable_parameters_test)
+        * [TRANSCEIVER-6: Telemetry: 400ZR Optics performance metrics (pm) streaming.](zr_pm_test)
         * [TRANSCEIVER-8: Telemetry: 400ZR Optics module temperature streaming.](zr_temperature_test)
         * [TRANSCEIVER-9: Telemetry: 400ZR TX laser bias current telemetry values streaming.](zr_laser_bias_current_test)
         * [TRANSCEIVER-10: Telemetry: 400ZR Optics FEC(Forward Error Correction) Uncorrectable Frames Streaming.](zr_fec_uncorrectable_frames_test)
