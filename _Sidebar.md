@@ -150,6 +150,7 @@
         * [TRANSCEIVER-10: Telemetry: 400ZR Optics FEC(Forward Error Correction) Uncorrectable Frames Streaming.](zr_fec_uncorrectable_frames_test)
         * [TRANSCEIVER-11: Telemetry: 400ZR Optics logical channels provisioning and related telemetry.](zr_logical_channels_test)
         * [TRANSCEIVER-12: Telemetry: 400ZR Transceiver Supply Voltage streaming.](zr_supply_voltage_test)
+        * [TRANSCEIVER-13: Configuration: 400ZR Transceiver Low Power Mode Setting.](zr_low_power_mode_test)
         * [TUN-1.4: Interface based IPv6 GRE Encapsulation](tunnel_interface_based_ipv6_gre_encapsulation_test)
         * [TUN-1.9: GRE inner packet DSCP](tunnel_acl_based_test)
 
