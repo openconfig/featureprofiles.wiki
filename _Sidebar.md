@@ -101,6 +101,7 @@
         * [RT-5.2: Aggregate Interfaces](aggregate_test)
         * [RT-5.3: Aggregate Balancing](balancing_test)
         * [RT-5.4: Aggregate Forwarding Viable](aggregate_forwarding_viable_test)
+        * [RT-5.5: Interface hold-time](holdtime_test)
         * [RT-5.6: Interface Loopback mode](interface_loopback_aggregate)
         * [RT-5.8: IPv6 Link Local](ipv6_link_local_test)
         * [RT-5.9: Disable IPv6 ND Router Arvetisment](disable_ipv6_nd_ra_test)
