@@ -150,6 +150,7 @@
         * [TR-6.1: Remote Syslog feature config](otg_tests)
         * [TRANSCEIVER-1: Telemetry: 400ZR Chromatic Dispersion(CD) telemetry values streaming](zr_cd_test)
         * [TRANSCEIVER-3: Telemetry: 400ZR Optics firmware version streaming](zr_firmware_version_test)
+        * [TRANSCEIVER-4: Telemetry: 400ZR RX input and TX output power telemetry values streaming.](zr_input_output_power_test)
         * [TRANSCEIVER-5: Configuration: 400ZR channel frequency, output TX launch power and operational mode setting.](zr_tunable_parameters_test)
         * [TRANSCEIVER-6: Telemetry: 400ZR Optics performance metrics (pm) streaming.](zr_pm_test)
         * [TRANSCEIVER-7: Telemetry: 400ZR Optics inventory info streaming](zr_inventory_test)
