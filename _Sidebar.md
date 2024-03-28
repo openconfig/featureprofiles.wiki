@@ -111,6 +111,7 @@
         * [RT-7.2: BGP Policy Community Set](community_test)
         * [RT-7.3: BGP Policy AS Path Set](aspath_test)
         * [RT-7.4: BGP Policy AS Path Set and Community Set](aspath_and_community_test)
+        * [RT-7.5: BGP Policy - Match and Set Link Bandwidth Community](link_bandwidth_test)
         * [SEC-3.1: Authentication](tls_authentication_over_grpc_test)
         * [SFLOW-1: sFlow Configuration and Sampling](sflow_base_test)
         * [System-1: System testing](system_base_test)
