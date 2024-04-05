@@ -80,7 +80,7 @@
         * [RT-1.28: BGP to IS-IS redistribution](bgp_isis_redistribution_test)
         * [RT-1.29: BGP chained import/export policy attachment](chained_policies_test)
         * [RT-1.30: BGP nested import/export policy attachment](nested_policies)
-        * [RT-1.32: BGP policy actions - MED, LocPref, prepend, flow-control](actions_MED_LocPref_prepend_flow_control)
+        * [RT-1.32: BGP policy actions - MED, LocPref, prepend, flow-control](actions_med_localpref_prepend_flow_control)
         * [RT-1.33: BGP Policy with prefix-set matching](prefix_set_test)
         * [RT-1.51: BGP multipath ECMP](bgp_multipath_ecmp_test)
         * [RT-1.52: BGP multipath UCMP support with Link Bandwidth Community](bgp_multipath_wecmp_lbw_community_test)
