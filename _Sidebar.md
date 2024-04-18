@@ -77,6 +77,7 @@
         * [RT-1.23: BGP AFI SAFI OC DEFAULTS](bgp_afi_safi_defaults)
         * [RT-1.24: BGP 2-Byte and 4-Byte ASN support with policy](bgp_2byte_4byte_asn_policy_test)
         * [RT-1.26: Basic static route support](basic_static_route_support_test)
+        * [RT-1.27: Static route to BGP redistribution](static_route_bgp_redistribution_test)
         * [RT-1.28: BGP to IS-IS redistribution](bgp_isis_redistribution_test)
         * [RT-1.29: BGP chained import/export policy attachment](chained_policies_test)
         * [RT-1.30: BGP nested import/export policy attachment](nested_policies)
