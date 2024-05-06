@@ -93,6 +93,7 @@
         * [RT-2.9: IS-IS  metric style wide enabled](isis_metric_style_wide_enabled_test)
         * [RT-2.10: IS-IS change LSP lifetime](isis_change_lsp_lifetime_test)
         * [RT-2.11: IS-IS Passive is enabled at the area level](isis_interface_level_passive_test)
+        * [RT-2.12: Static route to IS-IS redistribution](static_route_isis_redistribution)
         * [RT-2.13: Weighted-ECMP for IS-IS](weighted_ecmp_test)
         * [RT-2.14: IS-IS Drain Test](isis_drain_test)
         * [RT-3.1: Policy based VRF selection](base_vrf_selection)
