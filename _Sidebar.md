@@ -156,6 +156,7 @@
         * [TE-15.1: gRIBI Compliance](gribigo_compliance_test)
         * [TE-16.1: basic encapsulation tests](basic_encap_test)
         * [TE-16.2: encapsulation FRR scenarios](encap_frr)
+        * [TE-16.3: encapsulation FRR scenarios](encap_frr_with_reencap_vrf_test)
         * [TE-17.1: VRF selection policy driven TE](vrf_policy_driven_te)
         * [TR-6.1: Remote Syslog feature config](otg_tests)
         * [TRANSCEIVER-1: Telemetry: 400ZR Chromatic Dispersion(CD) telemetry values streaming](zr_cd_test)
