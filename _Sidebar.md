@@ -56,6 +56,7 @@
         * [P4RT-2.2: P4RT Metadata Validation](metadata_validation_test)
         * [P4RT-3.1: Google Discovery Protocol: PacketIn](google_discovery_protocol_packetin_test)
         * [P4RT-3.2: Google Discovery Protocol: PacketOut](google_discovery_protocol_packetout_test)
+        * [P4RT-3.21: Google Discovery Protocol: PacketOut with LAG](google_discovery_protocol_packetout_lag_test)
         * [P4RT-5.1: Traceroute: PacketIn](traceroute_packetin_test)
         * [P4RT-5.2: Traceroute Packetout](traceroute_packetout_test)
         * [P4RT-6.1: Required Packet I/O rate: Performance](performance_test)
