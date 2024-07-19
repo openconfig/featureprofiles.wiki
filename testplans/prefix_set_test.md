@@ -1,76 +1,78 @@
-# RT-1.33: BGP Policy with prefix-set matching
+# RT-1.53: prefix-list test
 
 ## Summary
 
-BGP policy configuration with prefix-set matching
+- Prefix list is updated and replaced correctly
 
 ## Testbed type
 
-*   https://github.com/openconfig/featureprofiles/blob/main/topologies/atedut_2.testbed
+*   https://github.com/openconfig/featureprofiles/blob/main/topologies/dut.testbed
 
 ## Procedure
-Establish eBGP sessions between:
-	•	ATE port-1 and DUT port-1
-	•	ATE port-2 and DUT port-2
-	•	Configure Route-policy under BGP neighbor/session address-family
 
-For IPv4:
-Create two prefix-sets as below:
-IPv4-prefix-set-1  - exact match on 10.23.15.0/26
-IPv4-prefix-set-2  - match on 10.23.0.0/16
-For IPv6:
-Create two prefix-sets as below:
-IPv6-prefix-set-1  - exact match on 2001:4860:f804::/48
-IPv6-prefix-set-2  - 65-128 match on ::/0
-For IPv4 and IPv6:
-	•	Configure BGP policy on DUT to allow routes based on IPv4-prefix-set-2 and reject routes based on IPv4-prefix-set-1 
-	•	Configure BGP policy on DUT to allow routes based on IPv6-prefix-set-1
-	•	and reject routes based on IPv6-prefix-set-2 
-	•	Validate that the prefixes are accepted after policy application.
-	•	DUT conditionally advertises prefixes received from ATE port-1 to ATE port-2 after policy application. Ensure that multiple routes are accepted and advertised to the neighbor on ATE port-2.
+### Applying configuration
 
-## Config Parameter Coverage
-/routing-policy/defined-sets/prefix-sets/prefix-set/config/mode
-/routing-policy/defined-sets/prefix-sets/prefix-set/config/name
-/routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/config/ip-prefix
-/routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/config/masklength-range
+For each section of configuration below, prepare a gnmi.SetBatch  with all the configuration items appended to one SetBatch. Then apply the configuration to the DUT in one gnmi.Set using the `replace` option
 
-/routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/state/ip-prefix
-/routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/state/masklength-range
-/routing-policy/defined-sets/prefix-sets/prefix-set/state/mode
-/routing-policy/defined-sets/prefix-sets/prefix-set/state/name
+### RT-1.53.1 [TODO:https://github.com/openconfig/featureprofiles/issues/3306]
+#### Create a prefix-set with 2 prefixes
+*   Create a prefix-set with name "prefix-set-a"
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/config/name
+*   Set the mode to IPv4
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/config/mode
+*   Define two prefixes 10.240.31.48/28 and 173.36.128.0/20 with mask "exact"
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/config/ip-prefix
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/config/masklength-range
+*   Validate that the prefix-list is created correctly with two prefixes i.e. 10.240.31.48/28 and 173.36.128.0/20
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/state/name
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/state/mode
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/state/ip-prefix
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/state/masklength-range
 
-/routing-policy/policy-definitions/policy-definition/statements/statement/conditions/match-prefix-set/config/match-set-options
-/routing-policy/policy-definitions/policy-definition/statements/statement/conditions/match-prefix-set/config/prefix-set
+### RT-1.53.2 [TODO:https://github.com/openconfig/featureprofiles/issues/3306]
+#### Replace the prefix-set by replacing an existing prefix with new prefix
+*   Define two prefixes 10.240.31.48/28 and 173.36.144.0/20 with mask "exact"
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/config/ip-prefix
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/config/masklength-range
+*   Relpace the previous prefix-list
+*   Validate that the prefix-list is created correctly with two prefixes i.e. 10.240.31.48/28 and 173.36.144.0/20
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/state/name
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/state/mode
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/state/ip-prefix
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/state/masklength-range
 
-## Telemetry Parameter coverage
-N/A
-Protocol/RPC Parameter coverage
-N/A
-Minimum DUT platform requirement
-vRX
+### RT-1.53.3 [TODO:https://github.com/openconfig/featureprofiles/issues/3306]
+### Replace the prefix-set with 2 existing and a new prR
+*   Define three prefixes 10.240.31.48/28, 10.240.31.64/28 and 173.36.144.0/20 with mask "exact"
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/config/ip-prefix
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/config/masklength-range
+*   Replace the previous prefix-list
+*   Validate that the prefix-list is created correctly with three prefixes 10.240.31.48/28, 10.240.31.64/28 and 173.36.144.0/20
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/state/name
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/state/mode
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/state/ip-prefix
+    *   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/state/masklength-range
 
 ## OpenConfig Path and RPC Coverage
 
 The below yaml defines the OC paths intended to be covered by this test. OC
 paths used for test setup are not listed here.
 
-```yaml 
+```yaml
 paths:
   ## Config paths
+  ### prefix-set
+  /routing-policy/defined-sets/prefix-sets/prefix-set/name:
   /routing-policy/defined-sets/prefix-sets/prefix-set/config/mode:
-  /routing-policy/defined-sets/prefix-sets/prefix-set/config/name:
   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/config/ip-prefix:
   /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/config/masklength-range:
-  /routing-policy/policy-definitions/policy-definition/statements/statement/conditions/match-prefix-set/config/match-set-options:
-  /routing-policy/policy-definitions/policy-definition/statements/statement/conditions/match-prefix-set/config/prefix-set:
 
   ## State paths
-  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/state/session-state:
-  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/afi-safis/afi-safi/state/prefixes/installed:
-  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/afi-safis/afi-safi/state/prefixes/received-pre-policy:
-  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/afi-safis/afi-safi/state/prefixes/sent:
-  /routing-policy/policy-definitions/policy-definition/statements/statement/state/name:
+  ### prefix-list
+  /routing-policy/defined-sets/prefix-sets/prefix-set/state/name:
+  /routing-policy/defined-sets/prefix-sets/prefix-set/state/mode:
+  /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/state/ip-prefix:
+  /routing-policy/defined-sets/prefix-sets/prefix-set/prefixes/prefix/state/masklength-range:
 
 rpcs:
   gnmi:

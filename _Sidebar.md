@@ -90,6 +90,7 @@
         * [RT-1.34: BGP route-distance configuration](admin_distance_test)
         * [RT-1.51: BGP multipath ECMP](bgp_multipath_ecmp_test)
         * [RT-1.52: BGP multipath UCMP support with Link Bandwidth Community](bgp_multipath_wecmp_lbw_community_test)
+        * [RT-1.53: prefix-list test](prefix_set_test)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
         * [RT-2.6: IS-IS Hello-Padding  enabled at interface level](isis_interface_hello_padding_enable_test)
