@@ -1,6 +1,7 @@
 * [Home](Home)
     * Test Plans
         * [Authz: General Authz (1-4) tests](authz)
+        * [CNTR-1: Basic container lifecycle via `gnoi.Containerz`.](container_lifecycle)
         * [CNTR-2: Container network connectivity tests](container_connectivity)
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
         * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
