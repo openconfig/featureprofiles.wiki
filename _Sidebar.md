@@ -35,6 +35,7 @@
         * [gNMI-1.21: Integrated Circuit Hardware Resource Utilization Test](utilization_test)
         * [gNMI-1.22: Controller card port attributes](port)
         * [gNMI-1.27: gNMI Sample Mode Test](gnmi_sample_mode_test)
+        * [GNMI-2: gnmi_subscriptionlist_test](gnmi_subscriptionlist_test)
         * [gNOI-2.1: Packet-based Link Qualification](packet_link_qualification_test)
         * [gNOI-3.1: Complete Chassis Reboot](complete_chassis_reboot)
         * [gNOI-3.2: Per-Component Reboot](per_component_reboot_test)
