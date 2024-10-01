@@ -126,6 +126,7 @@
         * [RT-7.5: BGP Policy - Match and Set Link Bandwidth Community](link_bandwidth_test)
         * [RT-7.8: BGP Policy Match Standard Community and Add Community Import/Export Policy](comm_match_action_test)
         * [RT-7.11: BGP Policy - Import/Export Policy Action Using Multiple Criteria](import_export_multi_test)
+        * [RT-14.2: GRIBI Route Test](gribi_route_test)
         * [SEC-3.1: Authentication](tls_authentication_over_grpc_test)
         * [SFLOW-1: sFlow Configuration and Sampling](sflow_base_test)
         * [System-1: System testing](system_base_test)
