@@ -15,15 +15,14 @@ Verify that GDP packets can be sent by the controller.
 *	Repeat sending the packet in the same way but from the secondary connection.
 *	Verify that the packet is not received on the ATE.
 
-
-
-## Config Parameter coverage
-
-No new configuration covered.
-
-## Telemetry Parameter coverage
-
-No new telemetry covered.
+## OpenConfig Path and RPC Coverage
+```yaml
+rpcs:
+  gnmi:
+    gNMI.Get:
+    gNMI.Set:
+    gNMI.Subscribe:
+```
 
 ## Minimum DUT platform requirement
 

@@ -18,17 +18,20 @@ BGP remove private AS
     *   PRIV_AS1 AS1
     *   AS1 PRIV_AS1 AS2
 
-## Config Parameter coverage
+## OpenConfig Path and RPC Coverage
+```yaml
+paths:
+  ## Config Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/bgp/peer-groups/peer-group/config/remove-private-as:
 
-*   /network-instances/network-instance/protocols/protocol/bgp/peer-groups/peer-group/config/remove-private-as
+  ## Telemetry Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/bgp/rib/attr-sets/attr-set/as4-path/as4-segment/state/index:
 
-## Telemetry Parameter coverage
-
-*   /network-instances/network-instance/protocols/protocol/bgp/rib/attr-sets/attr-set/as4-path/as4-segment/state
-
-## Protocol/RPC Parameter coverage
-
-N/A
+rpcs:
+  gnmi:
+    gNMI.Subscribe:
+    gNMI.Set:
+```
 
 ## Minimum DUT platform requirement
 

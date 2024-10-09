@@ -13,15 +13,14 @@ Verify that LLDP packets are punted with correct metadata.
 *	Send an LLDP packet from the ATE and verify that it is received by the client.
 *	Verify that the packet has the ingress_singleton_port metadata set and it corresponds to the interface ID of the port that the packet was received on.
 
-
-
-## Config Parameter coverage
-
-No new configuration covered.
-
-## Telemetry Parameter coverage
-
-No new telemetry covered.
+## OpenConfig Path and RPC Coverage
+```yaml
+rpcs:
+  gnmi:
+    gNMI.Get:
+    gNMI.Set:
+    gNMI.Subscribe:
+```
 
 ## Minimum DUT platform requirement
 

@@ -15,21 +15,18 @@ Verify that both Packetin and Packetout traffic is handled by the P4RT server at
 *	Setup packetout packets for GDP, LLDP and traceroute from the P4RT client.
 *   Start both packetin and packetout traffic at the same rate simultaneously. 
 *	Verify no packetloss for both directions of traffic.
-*   Verify the metadata ID and the value for all three traffic types on the P4RT client for packetin. 
+*   Verify the metadata ID and the value for all three traffic types on the P4RT client for packetin.
 
-
-## Config Parameter coverage
-
-*    /components/component/integrated-circuit/config/node-id
-*    /interfaces/interface/config/id
-
-
-## Telemetry Parameter coverage
-
-No new telemetry covered.
-
-
-## Protocol/RPC Parameter coverage
-
-No new Protocol/RPC covered.
+## OpenConfig Path and RPC Coverage
+```yaml
+paths:
+  /components/component/integrated-circuit/config/node-id:
+    platform_type: ["INTEGRATED_CIRCUIT"]
+  /interfaces/interface/config/id:
+rpcs:
+  gnmi:
+    gNMI.Get:
+    gNMI.Set:
+    gNMI.Subscribe:
+```
 

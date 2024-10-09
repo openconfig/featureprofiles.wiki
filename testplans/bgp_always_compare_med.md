@@ -18,20 +18,22 @@ BGP always compare MED
 *   Validate the change of traffic flow because of the change (OTG Port2).
 *   Validate session state and capabilities received on DUT using telemetry.     
 
-## Config Parameter coverage
+## OpenConfig Path and RPC Coverage
+```yaml
+paths:
+  ## Config Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/bgp/global/route-selection-options/config/always-compare-med:
+  /network-instances/network-instance/protocols/protocol/bgp/global/afi-safis/afi-safi/route-selection-options/config/always-compare-med:
 
-*   /route-selection-options/config/always-compare-med 
-*   /global/afi-safis/afi-safi/route-selection-options/config/always-compare-med 
-*   /global/route-selection-options/config/always-compare-med 
+  ## Telemetry Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/bgp/global/route-selection-options/state/always-compare-med:
+  /network-instances/network-instance/protocols/protocol/bgp/global/afi-safis/afi-safi/route-selection-options/state/always-compare-med:
 
-## Telemetry Parameter coverage
-
-*   /global/afi-safis/afi-safi/route-selection-options/state/always-compare-med 
-*   /global/route-selection-options/state/always-compare-med 
-
-## Protocol/RPC Parameter coverage
-
-N/A
+rpcs:
+  gnmi:
+    gNMI.Subscribe:
+    gNMI.Set:
+```
 
 ## Minimum DUT platform requirement
 

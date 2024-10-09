@@ -16,19 +16,15 @@ Verify that Traceroute packets are punted with correct metadata.
 *	Send IPv6 packets from the ATE with HopLimit=1 and verify that packets with HopLimit=1 are received by the client.
 *	Verify that the packets have both ingress_singleton_port and egress_singleton_port metadata set.
 
-
-## Config Parameter coverage
-
-*    /components/component/integrated-circuit/config/node-id
-*    /interfaces/interface/config/id
-
-
-## Telemetry Parameter coverage
-
-No new telemetry covered.
-
-
-## Protocol/RPC Parameter coverage
-
-No new Protocol/RPC covered.
-
+## OpenConfig Path and RPC Coverage
+```yaml
+paths:
+  /components/component/integrated-circuit/config/node-id:
+    platform_type: ["INTEGRATED_CIRCUIT"]
+  /interfaces/interface/config/id:
+rpcs:
+  gnmi:
+    gNMI.Get:
+    gNMI.Set:
+    gNMI.Subscribe:
+```

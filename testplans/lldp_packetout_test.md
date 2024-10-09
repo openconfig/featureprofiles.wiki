@@ -13,17 +13,13 @@ Verify that LLDP packets can be sent by the controller.
 *	Send an LLDP packet from the client with egress_singleton_port set to one of the connected interfaces.
 *	Verify that the LLDP packet is received on the ATE port connected to the indicated interface.
 
-
-
-
-## Config Parameter coverage
-
-No new configuration covered.
-
-## Telemetry Parameter coverage
-
-No new telemetry covered.
-
-## Minimum DUT platform requirement
+## OpenConfig Path and RPC Coverage
+```yaml
+rpcs:
+  gnmi:
+    gNMI.Get:
+    gNMI.Set:
+    gNMI.Subscribe:
+```
 
 vRX if the vendor implementation supports FIB-ACK simulation, otherwise FFF.

@@ -25,19 +25,22 @@
 *   Re-establish the IBGP sessions by tcp reset.
 *   Validate that the min MSS value has been adjusted to be below 1500 bytes on the tcp session.
 
-## Config Parameter coverage
+## OpenConfig Path and RPC Coverage
+```yaml
+paths:
+  ## Config Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/transport/config/tcp-mss:
+  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/transport/config/mtu-discovery:
 
-*   /neighbors/neighbor/transport/config/tcp-mss 
-*   /neighbors/neighbor/transport/config/mtu-discovery 
+  ## Telemetry Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/transport/state/tcp-mss:
+  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/transport/state/mtu-discovery:
 
-## Telemetry Parameter coverage
-
-*   /neighbors/neighbor/transport/state/tcp-mss 
-*   /neighbors/neighbor/transport/state/mtu-discovery 
-
-## Protocol/RPC Parameter coverage
-
-N/A
+rpcs:
+  gnmi:
+    gNMI.Subscribe:
+    gNMI.Set:
+```
 
 ## Minimum DUT platform requirement
 

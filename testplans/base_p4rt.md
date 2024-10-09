@@ -24,19 +24,16 @@ Validate that the P4RT server can accept basic configuration and Read/Write RPCs
 
 *   Repeat the same steps for another FAP and verify the Table entries. 
 
-
-## Config Parameter Coverage
-
-*    /components/component/integrated-circuit/config/node-id
-*    /interfaces/interface/config/id
-
-
-## Telemetry Parameter coverage
-
-No new telemetry covered.
-
-
-## Protocol/RPC Parameter coverage
-
-No new Protocol/RPC covered.
+## OpenConfig Path and RPC Coverage
+```yaml
+paths:
+  /components/component/integrated-circuit/config/node-id:
+    platform_type: ["INTEGRATED_CIRCUIT"]
+  /interfaces/interface/config/id:
+rpcs:
+  gnmi:
+    gNMI.Get:
+    gNMI.Set:
+    gNMI.Subscribe:
+```
 

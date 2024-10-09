@@ -106,3 +106,16 @@ Validate the P4RT server handles primary election and failover.
                 writes for clients with `election_id=9` & `election_id=10`.
 *   TODO: Enable P4RT on an additional FAP and verify that the same set of
     scenarios work independently of the first FAP
+
+## OpenConfig Path and RPC Coverage
+```yaml
+paths:
+  /components/component/integrated-circuit/config/node-id:
+    platform_type: ["INTEGRATED_CIRCUIT"]
+  /interfaces/interface/config/id:
+rpcs:
+  gnmi:
+    gNMI.Get:
+    gNMI.Set:
+    gNMI.Subscribe:
+```

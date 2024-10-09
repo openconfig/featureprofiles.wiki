@@ -48,48 +48,21 @@ Test the normal session establishment and termination:
     *   Explicit holdtime interval and keepalive interval.
     *   Explicit connect retry interval.
 
-## Config Parameter coverage
+## OpenConfig Path and RPC Coverage
+```yaml
+paths:
+  ## Config Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/timers/config/hold-time:
+  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/timers/config/keepalive-interval:
 
-*   For prefix:
+  ## Telemetry Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/state/last-established:
+  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/state/messages/received/NOTIFICATION:
+  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/timers/state/negotiated-hold-time:
+  /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor/state/supported-capabilities:
 
-    *   /network-instances/network-instance/protocols/protocol/bgp/global
-
-*   For Parameters:
-
-    *   config/as
-    *   config/router-id
-    *   config/peer-as
-    *   config/local-as
-    *   config/description
-    *   timers/config/hold-time
-    *   timers/config/keepalive-interval
-    *   timers/config/minimum-route-advertisement-interval
-
-*   For prefixes:    
-
-    *   /network-instances/network-instance/protocols/protocol/bgp/peer-groups/peer-group
-    *   /network-instances/network-instance/protocols/protocol/bgp/neighbors/neighbor
-    
-## Telemetry Parameter coverage   
-    
-*   For prefix:
-    
-    *   /network-instances/network-instance/protocols/protocol/bgp/
-
-*   For Parameters:
-
-    *   state/last-established
-    *   state/messages/received/NOTIFICATION
-    *   state/negotiated-hold-time
-    *   state/supported-capabilities
-
-## Protocol/RPC Parameter coverage
-
-*   BGP
-    
-    *   OPEN
-    
-        *   Version
-        *   My Autonomous System
-        *   BGP Identifier
-        *   Hold Time
+rpcs:
+  gnmi:
+    gNMI.Subscribe:
+    gNMI.Set:
+```

@@ -23,23 +23,18 @@
     * Verify that the remaining lifetime of the lsp is remaining lifetime = configured lifetime - time passed since the LSP PDU generation.
     * Verify that once the new LSP PDU is generated the sequence number and checksum of the new LSP PDU is updated
 
-## Config Parameter coverage
+## OpenConfig Path and RPC Coverage
+```yaml
+paths:
+  ## Config Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/isis/global/timers/config/lsp-lifetime-interval:
 
-* For prefix:
+  ## Telemetry Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/isis/global/timers/state/lsp-lifetime-interval:
+  /network-instances/network-instance/protocols/protocol/isis/levels/level/link-state-database/lsp/state/remaining-lifetime:
 
-    * /network-instances/network-instance/protocols/protocol/isis/
-
-* Parameters:
-
-    * global/timers/config/lsp-lifetime-interval 
-
-## Telemetry Parameter coverage
-
-* For prefix:
-
-    * /network-instances/network-instance/protocols/protocol/isis/
-
-* Parameters:
-
-    * global/timers/state/lsp-lifetime-interval
-    * levels/level/link-state-database/lsp/state/remaining-lifetime
+rpcs:
+  gnmi:
+    gNMI.Subscribe:
+    gNMI.Set:
+```

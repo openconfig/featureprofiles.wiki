@@ -20,26 +20,21 @@ Ensure that IS-IS updates reflect parameter changes on DUT.
         port via configuration, update value in configuration, and ensure that
         ATE and DUT telemetry reflects the change.
 
-## Config Parameter Coverage
+## OpenConfig Path and RPC Coverage
+```yaml
+paths:
+  ## Config Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/isis/global/lsp-bit/overload-bit/config/set-bit:
 
-For prefix: /network-instances/network-instance/protocols/protocol/isis/
+  ## Telemetry Parameter Coverage
+  /network-instances/network-instance/protocols/protocol/isis/global/lsp-bit/overload-bit/state/set-bit:
+  /network-instances/network-instance/protocols/protocol/isis/interfaces/interface/levels/level/afi-safi/af/state/metric:
 
-Parameters:
-
-*   global/lsp-bit/overload-bit/config/set-bit
-
-## Telemetry Parameter Coverage
-
-*   /network-instances/network-instance/protocols/protocol/isis/interfaces/interface/levels/level/afi-safi/af/state/metric
-
-*   /network-instances/network-instance/protocols/protocol/isis/global/lsp-bit/overload-bit/state/set-bit
-
-## Protocol/RPC Parameter Coverage
-
-*   IS-IS
-    *   LSP
-        *   Flags - overload bit (5)
-        *   TLV 22 metric field.
+rpcs:
+  gnmi:
+    gNMI.Subscribe:
+    gNMI.Set:
+```
 
 ## Minimum DUT Platform Requirement
 

@@ -25,17 +25,13 @@ and gRPC connections.
         *   Ensure gNMI set/get requests are denied with incorrect login or
             incorrect password.
 
-## Config Parameter coverage
-
-N/A
-
-## Telemetry Parameter coverage
-
-N/A
-
-## Protocol/RPC Parameter coverage
-
-N/A
+## OpenConfig Path and RPC Coverage
+```yaml
+rpcs:
+  gnmi:
+    gNMI.Set:
+    gNMI.Subscribe:
+```
 
 ## Minimum DUT platform requirement
 

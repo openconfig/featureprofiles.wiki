@@ -12,15 +12,13 @@ Ensure that IS-IS metric change can drain traffic from a DUT trunk interface
 * Change the ISIS metric of trunk-2 to 1000 value. Validate that 100% of the traffic is going out of only trunk-3 and there is no traffic loss.
 * Revert back the ISIS metric on trunk-2. Validate that the traffic is going via both trunk-2 and trunk-3, and there is no traffic loss.
 
-## Config Parameter Coverage
-
-## Telemetry Parameter Coverage
-
-## Protocol/RPC Parameter Coverage
-
-*   IS-IS
-    *   LSP
-        *   TLV 22 metric field.
+## OpenConfig Path and RPC Coverage
+```yaml
+rpcs:
+  gnmi:
+    gNMI.Subscribe:
+    gNMI.Set:
+```
 
 ## Minimum DUT Platform Requirement
 
