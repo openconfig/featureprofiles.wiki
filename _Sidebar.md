@@ -106,6 +106,7 @@
         * [RT-2.12: Static route to IS-IS redistribution](static_route_isis_redistribution)
         * [RT-2.13: Weighted-ECMP for IS-IS](weighted_ecmp_test)
         * [RT-2.14: IS-IS Drain Test](isis_drain_test)
+        * [RT-2.15: IS-IS Graceful Restart Helper](graceful_restart_helper)
         * [RT-3.1: Policy based VRF selection](base_vrf_selection)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
         * [RT-4.10: AFTs Route Summary](route_summary_counters_test)
