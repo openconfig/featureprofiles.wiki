@@ -6,6 +6,8 @@
         * [CNTR-2: Container network connectivity tests](container_connectivity)
         * [Credentialz-1: Password console login](password_console_login)
         * [Credentialz-2: SSH Password Login Disallowed](ssh_password_login_disallowed)
+        * [Credentialz-3: Host Certificates](host_certificates)
+        * [Credentialz-4: SSH Public Key Authentication](ssh_public_key_authentication)
         * [DP-1.2: QoS policy feature config](qos_policy_config_test)
         * [DP-1.3: QoS ECN feature config](qos_ecn_config_test)
         * [DP-1.4: QoS Interface Output Queue Counters](qos_output_queue_counters_test)
