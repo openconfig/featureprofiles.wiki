@@ -2,6 +2,7 @@
     * Test Plans
         * [ACCTZ-1.1: Record Subscribe Full](record_subscribe_full)
         * [ACCTZ-2.1: Record Subscribe Partial](record_subscribe_partial)
+        * [ACCTZ-3.1: Record Subscribe Non-gRPC](record_subscribe_non_grpc)
         * [ACCTZ-4.1: Record History Truncation](record_history_truncation)
         * [ACCTZ-4.2: Record Payload Truncation](record_payload_truncation)
         * [Authz: General Authz (1-4) tests](authz)
