@@ -104,6 +104,7 @@
         * [RT-1.51: BGP multipath ECMP](bgp_multipath_ecmp_test)
         * [RT-1.52: BGP multipath UCMP support with Link Bandwidth Community](bgp_multipath_wecmp_lbw_community_test)
         * [RT-1.53: prefix-list test](prefix_set_test)
+        * [RT-1.54: BGP Override AS-path split-horizon](bgp_override_as_path_split_horizon_test)
         * [RT-1.55: BGP session mode (active/passive)](bgp_session_mode_configuration_test)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
