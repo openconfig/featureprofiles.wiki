@@ -22,6 +22,7 @@
         * [DP-1.10: Mixed strict priority and WRR traffic test](mixed_sp_wrr_traffic_test)
         * [DP-1.11: Bursty traffic test](bursty_traffic_test)
         * [DP-1.14: QoS basic test](qos_basic_test)
+        * [DP-1.17: DSCP Transparency with ECN](dscp_transparency_test)
         * [DP-2.4: Police traffic on input matching all packets using 1 rate, 2 color marker](ingress_police_default)
         * [example-0.1: Topology Test](topology_test)
         * [FP-1.1: Power admin DOWN/UP Test](power_admin_down_up_test)
