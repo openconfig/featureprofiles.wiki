@@ -39,7 +39,7 @@
         * [gNMI-1.13: Optics Telemetry, Instant, threshold, and miscellaneous static info](optics_power_and_bias_current_test)
         * [gNMI-1.14: OpenConfig metadata consistency during large config push](large_set_consistency_test)
         * [gNMI-1.15: Set Requests](gnmi_set_test)
-        * [gNMI-1.16: fabric redundancy test](fabric_redundancy_test)
+        * [gNMI-1.16: Fabric redundnacy test](fabric_redundancy_test)
         * [gNMI-1.17: Controller Card redundancy test](controller_card_redundancy_test)
         * [gNMI-1.18: gNMI subscribe with sample mode for backplane capacity counters](sampled_backplane_capacity_counters_test)
         * [gNMI-1.19: ConfigPush after Control Card switchover](SetRequest_controll_card_switchover)
