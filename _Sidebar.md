@@ -63,6 +63,7 @@
         * [MGT-1: Management HA solution test](management_ha_test)
         * [MPLS-1.1: MPLS label blocks using ISIS](label_block)
         * [MTU-1.3: Large IP Packet Transmission](large_ip_packet_transmission)
+        * [MTU-1.5: Path MTU handing](pmtu_handing)
         * [OC-1.2: Default Address Families](defaults_test)
         * [OC-26.1: Network Time Protocol (NTP)](system_ntp_test)
         * [P4RT-1.1: Base P4RT Functionality](base_p4rt)
