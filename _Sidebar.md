@@ -46,6 +46,7 @@
         * [gNMI-1.20: Telemetry: Optics Thresholds](optics_thresholds_test)
         * [gNMI-1.21: Integrated Circuit Hardware Resource Utilization Test](utilization_test)
         * [gNMI-1.22: Controller card port attributes](port)
+        * [gNMI-1.23: Telemetry: Aggregate Interface Counters](aggregate_interface_counters_test)
         * [gNMI-1.27: gNMI Sample Mode Test](gnmi_sample_mode_test)
         * [GNMI-2: gnmi_subscriptionlist_test](gnmi_subscriptionlist_test)
         * [gNOI-2.1: Packet-based Link Qualification](packet_link_qualification_test)
