@@ -190,7 +190,7 @@
         * [TE-16.3: encapsulation FRR scenarios](encap_frr_with_reencap_vrf_test)
         * [TE-17.1: VRF selection policy driven TE](vrf_policy_driven_te)
         * [TE-18.1: gRIBI MPLS in UDP Encapsulation](mpls_in_udp)
-        * [TR-6.1: Remote Syslog feature config](otg_tests)
+        * [TR-6.1: Remote Syslog feature config](remote_syslog)
         * [TRANSCEIVER-1 (400ZR_PLUS): Telemetry: 400ZR_PLUS Chromatic Dispersion(CD) telemetry values streaming](zrp_cd_test)
         * [TRANSCEIVER-1: Telemetry: 400ZR Chromatic Dispersion(CD) telemetry values streaming](zr_cd_test)
         * [TRANSCEIVER-3: Telemetry: 400ZR Optics firmware version streaming](zr_firmware_version_test)
