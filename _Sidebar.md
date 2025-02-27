@@ -89,6 +89,7 @@
         * [RT-1.4: BGP Graceful Restart](bgp_graceful_restart_test)
         * [RT-1.5: BGP Prefix Limit](bgp_prefix_limit_test)
         * [RT-1.7: Local BGP Test](local_bgp_test)
+        * [RT-1.8: BGP Route Reflector Test at scale](route_reflector_scale)
         * [RT-1.10: BGP Keepalive and HoldTimer Configuration Test](bgp_keepalive_and_holdtimer_configuration_test)
         * [RT-1.11: BGP remove private AS](bgp_remove_private_as)
         * [RT-1.12: BGP always compare MED](bgp_always_compare_med)
