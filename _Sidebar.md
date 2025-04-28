@@ -97,6 +97,7 @@
         * [RT-1.11: BGP remove private AS](bgp_remove_private_as)
         * [RT-1.12: BGP always compare MED](bgp_always_compare_med)
         * [RT-1.14: BGP Long-Lived Graceful Restart](bgp_long_lived_graceful_restart)
+        * [RT-1.15: BGP Addpath on scale with and without routing policy](addpath_scale)
         * [RT-1.19: BGP 2-Byte and 4-Byte ASN support](bgp_2byte_4byte_asn)
         * [RT-1.21: BGP TCP MSS and PMTUD](bgp_tcp_mss_path_mtu)
         * [RT-1.23: BGP AFI SAFI OC DEFAULTS](bgp_afi_safi_defaults)
