@@ -83,6 +83,7 @@
         * [P4RT-7.2: LLDP: PacketOut](lldp_packetout_test)
         * [PLT-1.1: Interface breakout Test](breakout_configuration)
         * [PLT-1.2: Parent component validation test](parent_component_validation)
+        * [PLT-1.3: OnChange Subscription Test for Breakout Interfaces](breakout_subscription_test)
         * [Replay-1.0: Record/replay presession test](presession_test)
         * [Replay-1.1: Record/replay diff command trees test](diff_command_trees)
         * [Replay-1.2: P4RT Replay Test](p4rt_replay)
