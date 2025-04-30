@@ -161,6 +161,7 @@
         * [SEC-3.1: Authentication](tls_authentication_over_grpc_test)
         * [SFLOW-1: sFlow Configuration and Sampling](sflow_base_test)
         * [SR-1.1: Transit forwarding to Node-SID via ISIS](isis_node_sid_forward)
+        * [SYS-2.1: Ingress control-plane ACL.](ingress_acl)
         * [System-1.1: System banner test](system_banner_test)
         * [System-1.2: System g protocol test](system_g_protocol_test)
         * [System-1.3: System hostname test](hostname_test)
