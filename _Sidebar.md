@@ -231,6 +231,7 @@
         * [TRANSCEIVER-12: Telemetry: 400ZR Transceiver Supply Voltage streaming.](zr_supply_voltage_test)
         * [TRANSCEIVER-13 (400ZR_PLUS): Configuration: 400ZR_PLUS Transceiver Low Power Mode Setting.](zrp_low_power_mode_test)
         * [TRANSCEIVER-13: Configuration: 400ZR Transceiver Low Power Mode Setting.](zr_low_power_mode_test)
+        * [TUN-1.3: Interface based IPv4 GRE Encapsulation](tunnel_interface_based_ipv4_gre_encapsulation_test)
         * [TUN-1.4: Interface based IPv6 GRE Encapsulation](tunnel_interface_based_ipv6_gre_encapsulation_test)
         * [TUN-1.9: GRE inner packet DSCP](tunnel_acl_based_test)
 
