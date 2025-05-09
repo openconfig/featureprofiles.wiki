@@ -82,6 +82,7 @@
         * [P4RT-6.1: Required Packet I/O rate: Performance](performance_test)
         * [P4RT-7.1: LLDP: PacketIn](lldp_packetin_test)
         * [P4RT-7.2: LLDP: PacketOut](lldp_packetout_test)
+        * [PF-1.21: Configurable IPv6 flow labels corresponding to IPV6 tunnels](flow_label_ipv6_tunnel)
         * [PLT-1.1: Interface breakout Test](breakout_configuration)
         * [PLT-1.2: Parent component validation test](parent_component_validation)
         * [PLT-1.3: OnChange Subscription Test for Breakout Interfaces](breakout_subscription_test)
