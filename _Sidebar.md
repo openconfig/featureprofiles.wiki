@@ -6,6 +6,7 @@
         * [ACCTZ-4.1: Record History Truncation](record_history_truncation)
         * [ACCTZ-4.2: Record Payload Truncation](record_payload_truncation)
         * [ACL-1.1: ACL match based on L3/L4 fields and DSCP value](acl_dscp_match)
+        * [AFT-1.1: AFTs Base](afts_base)
         * [Authz: General Authz (1-4) tests](authz)
         * [CNTR-1: Basic container lifecycle via `gnoi.Containerz`.](container_lifecycle)
         * [CNTR-2: Container network connectivity tests](container_connectivity)
