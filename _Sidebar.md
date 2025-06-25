@@ -87,6 +87,7 @@
         * [P4RT-7.2: LLDP: PacketOut](lldp_packetout_test)
         * [PF-1.12: MPLSoGRE IPV4 decapsulation of IPV4/IPV6 payload](mpls_gre_ipv4_decap_test)
         * [PF-1.14: MPLSoGRE IPV4 encapsulation of IPV4/IPV6 payload](mpls_gre_ipv4_encap_test)
+        * [PF-1.19: MPLSoGUE IPV4 decapsulation of IPV4/IPV6 payload](mpls_gue_ipv4_decap_test)
         * [PF-1.21: Configurable IPv6 flow labels corresponding to IPV6 tunnels](flow_label_ipv6_tunnel)
         * [PLT-1.1: Interface breakout Test](breakout_configuration)
         * [PLT-1.2: Parent component validation test](parent_component_validation)
