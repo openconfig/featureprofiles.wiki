@@ -17,6 +17,7 @@
         * [AFT-1.1: AFTs Base](afts_base)
         * [AFT-2.1: AFTs Prefix Counters](afts_prefix_counters)
         * [AFT-3.1: AFTs Atomic Flag Check](afts_atomic)
+        * [AFT-5.1: AFTs DUT Reboot](afts_reboot)
         * [attestz-1: General enrollz and attestz tests](enrollz_and_attestz)
         * [Authz: General Authz (1-4) tests](authz)
         * [BMP-1.1: BMP Session Establishment and Telemetry Test](bmp_base_session_test)
