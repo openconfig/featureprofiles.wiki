@@ -137,6 +137,7 @@
         * [PF-1.20: MPLSoGUE IPV4 decapsulation of IPV4/IPV6 payload scale test](mpls_gue_ipv4_decap_scale_test)
         * [PF-1.21: Configurable IPv6 flow labels corresponding to IPV6 tunnels](flow_label_ipv6_tunnel)
         * [PF-1.22: GUEv1 Decapsulation and ECMP test for IPv4 and IPv6 payload](ipv4_guev1_decap_and_hashing_test)
+        * [PF-1.23: EthoCWoMPLSoGRE IPV4 forwarding of IPV4/IPV6 payload](encap_decap_gre)
         * [PLT-1.1: Interface breakout Test](breakout_configuration)
         * [PLT-1.2: Parent component validation test](parent_component_validation)
         * [PLT-1.3: OnChange Subscription Test for Breakout Interfaces](breakout_subscription_test)
