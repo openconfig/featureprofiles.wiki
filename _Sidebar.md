@@ -138,6 +138,7 @@
         * [PF-1.21: Configurable IPv6 flow labels corresponding to IPV6 tunnels](flow_label_ipv6_tunnel)
         * [PF-1.22: GUEv1 Decapsulation and ECMP test for IPv4 and IPv6 payload](ipv4_guev1_decap_and_hashing_test)
         * [PF-1.23: EthoCWoMPLSoGRE IPV4 forwarding of IPV4/IPV6 payload](encap_decap_gre)
+        * [PF-1.24: Add and remove interface bound to PBF](add_remove_policy_bound_interface_test)
         * [PF-2.3: Multiple VRFs and GUE DECAP in Default VRF](multiple_vrfs_and_gue_decap)
         * [PLT-1.1: Interface breakout Test](breakout_configuration)
         * [PLT-1.2: Parent component validation test](parent_component_validation)
