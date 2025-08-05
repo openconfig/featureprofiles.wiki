@@ -238,6 +238,7 @@
         * [System-1.2: System g protocol test](system_g_protocol_test)
         * [System-1.3: System hostname test](hostname_test)
         * [System-1.4: System time test](system_time_test)
+        * [System-1.5: System software-version test](system_software_version)
         * [TE-1.1: Static ARP](static_arp_test)
         * [TE-1.2: My Station MAC](my_station_mac_test)
         * [TE-2.1: gRIBI IPv4 Entry](ipv4_entry_test)
