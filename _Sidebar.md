@@ -27,6 +27,7 @@
         * [Certz-3: Server Certificate Rotation](server_certificate_rotation)
         * [Certz-4: Trust Bundle](trust_bundle)
         * [Certz-5: Trust Bundle Rotation](trust_bundle_rotation)
+        * [CFM-1.1: CFM over ETHoCWoMPLSoGRE](cfm_base)
         * [CNTR-1: Basic container lifecycle via `gnoi.Containerz`.](container_lifecycle)
         * [CNTR-2: Container network connectivity tests](container_connectivity)
         * [CPT-1.1: Interface based ARP policer](Ingress_ARP_policing)
