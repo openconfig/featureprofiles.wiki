@@ -182,6 +182,7 @@
         * [RT-1.55: BGP session mode (active/passive)](bgp_session_mode_configuration_test)
         * [RT-1.63: BGP Multihop](multihop)
         * [RT-1.64: BGP Import/Export Policy (Control plane only) Functional Test Case](Import_Export_Policy)
+        * [RT-1.65: BGP scale test](bgp_scale_test)
         * [RT-1.66: IPv4 Static Route with IPv6 Next-Hop](v4_static_route_with_v6_nh)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
