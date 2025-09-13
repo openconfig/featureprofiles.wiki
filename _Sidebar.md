@@ -97,6 +97,7 @@
         * [gNPSI-1: Sampling and Subscription Check](sampling_test)
         * [Health-1.1: Generic Health Check](system_generic_health_check)
         * [Health-1.2: Healthz component status paths](status)
+        * [INT-1.1: Interface Performance](dev_thruput)
         * [MGT-1: Management HA solution test](management_ha_test)
         * [MPLS-1.1: MPLS label blocks using ISIS](label_block)
         * [MPLS-1.2: MPLS Traffic Class Marking](mpls_tc)
