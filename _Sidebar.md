@@ -22,6 +22,7 @@
         * [Authz: General Authz (1-4) tests](authz)
         * [BMP-1.1: BMP Session Establishment and Telemetry Test](bmp_base_session_test)
         * [BMP-2.7: BMP Pre Policy Test](bmp_pre_policy_test)
+        * [BMP-2.8: BMP Post Policy Test](bmp_post_policy_test)
         * [bootz: General bootz bootstrap tests](bootz)
         * [Certz-1: gNSI Client Certificate Tests](client_certificates)
         * [Certz-2: Server Certificate](server_certificates)
