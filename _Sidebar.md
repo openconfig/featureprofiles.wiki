@@ -286,6 +286,7 @@
         * [TE-17.1: VRF selection policy driven TE](vrf_policy_driven_te)
         * [TE-18.1: gRIBI MPLS-in-UDP Encapsulation](mpls_in_udp)
         * [TE-18.3: MPLS in UDP Encapsulation Scale Test](mpls_in_udp_scale)
+        * [TE-18.4: ECMP hashing on outer and inner packets with MPLSoUDP encapsulation](mpls_over_udp_tunnel_hashing_test)
         * [TR-6.1: Remote Syslog feature config](remote_syslog)
         * [TR-6.2: Local logging destinations](console_vty_file)
         * [TRANSCEIVER-1.1: Telemetry: 400ZR Chromatic Dispersion(CD) telemetry values streaming](zr_cd_test)
@@ -320,6 +321,5 @@
         * [TUN-1.4: Interface based IPv6 GRE Encapsulation](tunnel_interface_based_ipv6_gre_encapsulation_test)
         * [TUN-1.6: Tunnel End Point Resize for Ecapsulation - Interface Based GRE Tunnel](tunnel_interface_based_resize_test)
         * [TUN-1.9: GRE inner packet DSCP](tunnel_acl_based_test)
-        * [TUN-2.9: ECMP hashing on outer and inner packets with MPLSoUDP encapsulation](mpls_over_udp_tunnel_hashing_test)
         * [URPF-1.1: uRPF validation from non-default network-instance](urpf_vrf_test)
 
