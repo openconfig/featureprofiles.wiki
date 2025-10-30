@@ -231,6 +231,7 @@
         * [RT-7.8: BGP Policy Match Standard Community and Add Community Import/Export Policy](comm_match_action_test)
         * [RT-7.10: Routing policy statement insertion and removal](statement_insertion_removal)
         * [RT-7.11: BGP Policy - Import/Export Policy Action Using Multiple Criteria](import_export_multi_test)
+        * [**RT-7.51: BGP Auto-Generated Link-Bandwidth Community**](auto_link_bandwidth_test)
         * [RT-8: Singleton with breakouts](singleton_with_breakouts)
         * [RT-10.1: Default Route Generation based on 192.0.0.0/8 Presence](policy_advertise_aggregate)
         * [RT-10.2: Non-default Route Generation based on 192.168.2.2/32 Presence in ISIS](generate_route)
