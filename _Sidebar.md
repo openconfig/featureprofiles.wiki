@@ -175,7 +175,7 @@
         * [RT-1.28: BGP to IS-IS redistribution](bgp_isis_redistribution_test)
         * [RT-1.29: BGP chained import/export policy attachment](chained_policies_test)
         * [RT-1.30: BGP nested import/export policy attachment](nested_policies)
-        * [RT-1.31: BGP 3 levels of nested import/export policy with match-set-options](3level_nested_policies)
+        * [RT-1.31: BGP 3 levels of nested import/export policy with match-set-options](bgp_3level_nested_policy_test)
         * [RT-1.32: BGP policy actions - MED, LocPref, prepend, flow-control](actions_med_localpref_prepend_flow_control)
         * [RT-1.33: BGP Policy with prefix-set matching](prefix_set_test)
         * [RT-1.34: BGP route-distance configuration](admin_distance_test)
