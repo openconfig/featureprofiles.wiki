@@ -84,6 +84,7 @@
         * [gNMI-1.23: Telemetry: Aggregate Interface Counters](aggregate_interface_counters_test)
         * [gNMI-1.24: gNMI Leaf-List Update Test](leaflist_update_test)
         * [gNMI-1.25: Telemetry: Interface Last Change Timestamp](telemetry_interface_last_change_test)
+        * [gNMI-1.26: Telemetry: Firewall High Availability.](telemetry_high_availability_test)
         * [gNMI-1.27: gNMI Sample Mode Test](gnmi_sample_mode_test)
         * [GNMI-2: gnmi_subscriptionlist_test](gnmi_subscriptionlist_test)
         * [gNOI-2.1: Packet-based Link Qualification on 100G and 400G links](packet_link_qualification_test)
