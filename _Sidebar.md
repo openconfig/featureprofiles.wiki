@@ -59,6 +59,7 @@
         * [DP-2.5: Police traffic on input matching all packets using 2 rate, 3 color marker](ingress_police_two_rate_three_color)
         * [DP-2.6: Police traffic on input matching all packets using 2 rate, 3 color marker with classifier](ingress_police_two_rate_three_color_with_classifier)
         * [example-0.1: Topology Test](topology_test)
+        * [FNT: Carrier Transitions Test](telemetry_interface_carrier_transitions_test)
         * [FP-1.1: Power admin DOWN/UP Test](power_admin_down_up_test)
         * [gNMI-1.1: cli Origin](cli_origin_test)
         * [gNMI-1.2: Benchmarking: Full Configuration Replace](full_configuration_replace_test)
