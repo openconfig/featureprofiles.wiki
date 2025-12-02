@@ -15,6 +15,7 @@
         * [ACL-1.2: ACL Update (Make-before-break)](acl_update_test)
         * [ACL-1.3: Large Scale ACL with TCAM profile](acl_large_scale)
         * [AFT-1.1: AFTs Base](afts_base)
+        * [AFT-1.2: AFTs slow collector](afts_slowcollector)
         * [AFT-1.3: AFTs collector Flap](collector_flap)
         * [AFT-2.1: AFTs Prefix Counters](afts_prefix_counters)
         * [AFT-3.1: AFTs Atomic Flag Check](afts_atomic)
