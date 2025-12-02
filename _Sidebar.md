@@ -60,6 +60,7 @@
         * [DP-2.4: Police traffic on input matching all packets using 1 rate, 2 color marker](ingress_police_default)
         * [DP-2.5: Police traffic on input matching all packets using 2 rate, 3 color marker](ingress_police_two_rate_three_color)
         * [DP-2.6: Police traffic on input matching all packets using 2 rate, 3 color marker with classifier](ingress_police_two_rate_three_color_with_classifier)
+        * [enrollz-2: enrollz test for TPM 1.2 Enrollment flow](enrollz_tpm12)
         * [example-0.1: Topology Test](topology_test)
         * [FNT: Carrier Transitions Test](telemetry_interface_carrier_transitions_test)
         * [FP-1.1: Power admin DOWN/UP Test](power_admin_down_up_test)
