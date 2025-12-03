@@ -238,6 +238,7 @@
         * [RT-7.5: BGP Policy - Match and Set Link Bandwidth Community](link_bandwidth_test)
         * [RT-7.6: BGP Link Bandwidth Community - Cumulative](linkbandwidth_aggregation)
         * [RT-7.8: BGP Policy Match Standard Community and Add Community Import/Export Policy](comm_match_action_test)
+        * [RT-7.9: BGP ECMP for iBGP with IS-IS protocol nexthop](multipath_bgp_ecmp_protocol_nexthop)
         * [RT-7.10: Routing policy statement insertion and removal](statement_insertion_removal)
         * [RT-7.11: BGP Policy - Import/Export Policy Action Using Multiple Criteria](import_export_multi_test)
         * [**RT-7.51: BGP Auto-Generated Link-Bandwidth Community**](auto_link_bandwidth_test)
