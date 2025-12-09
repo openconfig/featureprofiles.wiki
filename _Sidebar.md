@@ -243,7 +243,7 @@
         * [RT-7.11: BGP Policy - Import/Export Policy Action Using Multiple Criteria](import_export_multi_test)
         * [**RT-7.51: BGP Auto-Generated Link-Bandwidth Community**](auto_link_bandwidth_test)
         * [RT-8: Singleton with breakouts](singleton_with_breakouts)
-        * [RT-10.1: Default Route Generation based on 192.0.0.0/8 Presence](policy_advertise_aggregate)
+        * [RT-10.1: Default Route Generation based on 192.0.0.0/8 Presence](policy_advertise_aggregate_test)
         * [RT-10.2: Non-default Route Generation based on 192.168.2.2/32 Presence in ISIS](generate_route)
         * [RT-14.2: GRIBI Route Test](gribi_route_test)
         * [SEC-3.1: Authentication](tls_authentication_over_grpc_test)
