@@ -299,6 +299,7 @@
         * [TE-18.1: gRIBI MPLS-in-UDP Encapsulation](mpls_in_udp)
         * [TE-18.3: MPLS in UDP Encapsulation Scale Test](mpls_in_udp_scale)
         * [TE-18.4: ECMP hashing on outer and inner packets with MPLSoUDP encapsulation](mpls_over_udp_tunnel_hashing_test)
+        * [TestID-16.4: gRIBI to BGP Route Redistribution for IPv4](gribi_to_bgp_redistribution)
         * [TR-6.1: Remote Syslog feature config](remote_syslog)
         * [TR-6.2: Local logging destinations](console_vty_file)
         * [TRANSCEIVER-1.1: Telemetry: 400ZR Chromatic Dispersion(CD) telemetry values streaming](zr_cd_test)
