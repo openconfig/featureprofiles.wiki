@@ -254,6 +254,7 @@
         * [SYS-1.1: Test default COPP policy thresholds for Arista](default_copp_test)
         * [SYS-2.1: Ingress control-plane ACL.](ingress_acl)
         * [SYS-3.1: AAA and TACACS+ Configuration Verification Test Suite](tacacs)
+        * [SYS-4.1: System Mount Points State Verification](system_mount_points_state)
         * [System-1.1: System banner test](system_banner_test)
         * [System-1.2: System g protocol test](system_g_protocol_test)
         * [System-1.3: System hostname test](hostname_test)
