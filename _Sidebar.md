@@ -199,6 +199,7 @@
         * [RT-1.64: BGP Import/Export Policy (Control plane only) Functional Test Case](Import_Export_Policy)
         * [RT-1.65: BGP scale test](bgp_scale_test)
         * [RT-1.66: IPv4 Static Route with IPv6 Next-Hop](v4_static_route_with_v6_nh)
+        * [RT-1.67: IPv4 and IPv6 Static Route using Vlan Interface](static_route_with_vlan_interface)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
         * [RT-2.6: IS-IS Hello-Padding  enabled at interface level](isis_interface_hello_padding_enable_test)
