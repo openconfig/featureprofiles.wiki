@@ -34,6 +34,7 @@
         * [CFM-1.1: CFM over ETHoCWoMPLSoGRE](cfm_base)
         * [CNTR-1: Basic container lifecycle via `gnoi.Containerz`.](container_lifecycle)
         * [CNTR-2: Container network connectivity tests](container_connectivity)
+        * [CNTR-3: Container Supervisor Failover](supervisor_failover)
         * [CPT-1.1: Interface based ARP policer](Ingress_ARP_policing)
         * [Credentialz-1: Password console login](password_console_login)
         * [Credentialz-2: SSH Password Login Disallowed](ssh_password_login_disallowed)
