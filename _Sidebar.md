@@ -297,6 +297,8 @@
         * [TE-13.2: gRIBI route DELETE during Failover](route_removal_during_failover_test)
         * [TE-14.1: gRIBI Scaling](gribi_scaling)
         * [TE-14.2: encap and decap scale](encap_decap_scale)
+        * [TE-14.3: gRIBI Scaling - full scale setup, target T1](gribi_full_scale_t1)
+        * [TE-14.4: gRIBI Scaling - full scale setup, target T2](gribi_full_scale_t2)
         * [TE-15.1: gRIBI Compliance](gribigo_compliance_test)
         * [TE-16.1: basic encapsulation tests](basic_encap_test)
         * [TE-16.2: encapsulation FRR scenarios](encap_frr)
