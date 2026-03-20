@@ -65,7 +65,7 @@
         * [enrollz-2: enrollz test for TPM 1.2 Enrollment flow](enrollz_tpm12)
         * [example-0.1: Topology Test](topology_test)
         * [FP-1.1: Power admin DOWN/UP Test](power_admin_down_up_test)
-        * [FPD-1.1: FPD Status Test](fpd_status_test)
+        * [FPGA-1.1: FPGA Status Test](fpga_status_test)
         * [gNMI-1.1: cli Origin](cli_origin_test)
         * [gNMI-1.2: Benchmarking: Full Configuration Replace](full_configuration_replace_test)
         * [gNMI-1.3: Benchmarking: Drained Configuration Convergence Time](drained_configuration_convergence_time)
