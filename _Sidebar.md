@@ -193,6 +193,7 @@
         * [RT-1.33: BGP Policy with prefix-set matching](prefix_set_test)
         * [RT-1.34: BGP route-distance configuration](admin_distance_test)
         * [RT-1.35: BGP Graceful Restart Extended route retention (ExRR)](exrr)
+        * [RT-1.36: AIGP feature support test](aigp_test)
         * [RT-1.51: BGP multipath ECMP](bgp_multipath_ecmp_test)
         * [RT-1.52: BGP multipath UCMP support with Link Bandwidth Community](bgp_multipath_wecmp_lbw_community_test)
         * [RT-1.53: prefix-list test](prefix_set_test)
