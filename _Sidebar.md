@@ -219,6 +219,8 @@
         * [RT-2.14: IS-IS Drain Test](isis_drain_test)
         * [RT-2.15: IS-IS Extensions for Segment Routing](isis_extensions_segment_routing_test)
         * [RT-2.16: IS-IS Graceful Restart Helper](graceful_restart)
+        * [RT-2.17: IS-IS scale test](isis_scale_test)
+        * [RT-2.18: IS-IS Multi-adjacencies scale test](isis_scale_multi_adjacency_test)
         * [RT-3.1: Policy based VRF selection](base_vrf_selection)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
         * [RT-3.52: Multidimensional test for Static GUE Encap/Decap based on BGP path selection and selective DSCP marking](staticgueencap_and_bgp_path_selection)
