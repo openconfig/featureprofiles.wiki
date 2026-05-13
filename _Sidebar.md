@@ -97,6 +97,7 @@
         * [gNMI-1.26: Carrier Transitions Test](telemetry_interface_carrier_transitions_test)
         * [gNMI-1.27: gNMI Sample Mode Test](gnmi_sample_mode_test)
         * [gNMI-1.28: Telemetry: Interface openconfig validation.](telemetry_interfaces_test)
+        * [gNMI-1.29: Pipeline Counters Drops Test](pipeline_counters_drop_test)
         * [gNMI-2: gnmi_subscriptionlist_test](gnmi_subscriptionlist_test)
         * [gNMI-3: union_replace](union_replace_test)
         * [gNOI-2.1: Packet-based Link Qualification on 100G and 400G links](packet_link_qualification_test)
