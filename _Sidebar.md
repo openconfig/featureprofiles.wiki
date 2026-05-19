@@ -76,6 +76,7 @@
         * [gNMI-1.4: Telemetry: Inventory](telemetry_inventory_test)
         * [gNMI-1.5: Telemetry: Port Speed Test](telemetry_port_speed_test)
         * [gNMI-1.6: System gRPC Servers running in more than one network-instance](gnmi_ni_test)
+        * [gNMI-1.7: gNMI Resiliency Test](gnmi_resiliency_test)
         * [gNMI-1.8: Configuration Metadata-only Retrieve and Replace](annotation_test)
         * [gNMI-1.9: Get requests](system_gnmi_get_test)
         * [gNMI-1.10: Telemetry: Basic Check](telemetry_basic_check_test)
