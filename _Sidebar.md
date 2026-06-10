@@ -39,7 +39,7 @@
         * [CNTR-1: Basic container lifecycle via `gnoi.Containerz`.](container_lifecycle)
         * [CNTR-2: Container network connectivity tests](container_connectivity)
         * [CNTR-3: Container Supervisor Failover](supervisor_failover)
-        * [CPT-1.1: Interface based ARP policer](Ingress_ARP_policing)
+        * [CPT-1.1: Interface based ARP policer](ingress_arp_policing)
         * [Credentialz-1: Password console login](password_console_login)
         * [Credentialz-2: SSH Password Login Disallowed](ssh_password_login_disallowed)
         * [Credentialz-3: Host Certificates](host_certificates)
