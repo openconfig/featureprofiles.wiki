@@ -132,7 +132,7 @@
         * [OC-26.1: Network Time Protocol (NTP)](system_ntp_test)
         * [P4RT-1.1: Base P4RT Functionality](base_p4rt)
         * [P4RT-1.2: P4RT Daemon Failure](p4rt_daemon_failure_test)
-        * [P4RT-1.3: P4RT behavior when a device/node is dowm](p4rt_device_down_test)
+        * [P4RT-1.3: P4RT behavior when a device/node is down](p4rt_device_down_test)
         * [P4RT-2.1: P4RT Election](p4rt_election)
         * [P4RT-2.2: P4RT Metadata Validation](metadata_validation_test)
         * [P4RT-3.1: Google Discovery Protocol: PacketIn](google_discovery_protocol_packetin_test)
