@@ -278,6 +278,7 @@
         * [SYS-3.1: AAA and TACACS+ Configuration Verification Test Suite](tacacs)
         * [SYS-4.1: System Mount Points State Verification](system_mount_points_state)
         * [SYS-5.1: Configuration Commit Validation after Large gNMI-Set and reboot in parallel](large_gnmi_set_and_reboot)
+        * [SYS-6.1: SSO Extended Forwarding and Stability Validation](sso_extended_stability_test)
         * [System-1.1: System banner test](system_banner_test)
         * [System-1.2: System g protocol test](system_g_protocol_test)
         * [System-1.3: System hostname test](hostname_test)
