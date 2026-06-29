@@ -144,6 +144,7 @@
         * [P4RT-6.1: Required Packet I/O rate: Performance](performance_test)
         * [P4RT-7.1: LLDP: PacketIn](lldp_packetin_test)
         * [P4RT-7.2: LLDP: PacketOut](lldp_packetout_test)
+        * [Pathz: Path-level Authorization (1-3) tests](pathz)
         * [PF-1.1: IPv4/IPv6 policy-forwarding to indirect NH matching DSCP/TC.](match_dscp_indirect_next_hop)
         * [PF-1.2: Policy-based traffic GRE Encapsulation to IPv4 GRE tunnel](encap_gre_ipv4)
         * [PF-1.3: Policy-based IPv4 GRE Decapsulation](decap_gre_ipv4)
