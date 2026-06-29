@@ -216,6 +216,7 @@
         * [RT-1.66: IPv4 Static Route with IPv6 Next-Hop](v4_static_route_with_v6_nh)
         * [RT-1.67: IPv4 and IPv6 Static Route using Vlan Interface](static_route_with_vlan_interface)
         * [RT-1.71: BGP Disable Peer AS Filter (`disable-peer-as-filter`)](bgp_disable_peer_as_filter_test)
+        * [RT-1.103: DUT iBGP passive listener FNT with common router id](bgp_dynamic_neighbors)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
         * [RT-2.6: IS-IS Hello-Padding  enabled at interface level](isis_interface_hello_padding_enable_test)
