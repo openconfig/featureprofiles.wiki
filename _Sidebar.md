@@ -217,6 +217,7 @@
         * [RT-1.65: BGP scale test](bgp_scale_test)
         * [RT-1.67: IPv4 and IPv6 Static Route using Vlan Interface](static_route_with_vlan_interface)
         * [RT-1.71: BGP Disable Peer AS Filter (`disable-peer-as-filter`)](bgp_disable_peer_as_filter_test)
+        * [RT-1.73: Static Route Resilience Test](static_route_resiliency_test)
         * [RT-1.102: DUT eBGP FNTs coverage for new L3VPN params](bgp_vrf_l3vpn_parameters)
         * [RT-1.103: DUT iBGP passive listener FNT with common router id](bgp_dynamic_neighbors)
         * [RT-1.106: BGP RT Membership Constraints (RFC 4684)](bgp_rt_membership)
