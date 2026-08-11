@@ -327,6 +327,7 @@
         * [TE-14.4: gRIBI Scaling - full scale setup, target T2](gribi_full_scale_t2)
         * [TE-14.5: gRIBI Scaling - full scale setup, target T0](gribi_full_scale_t0)
         * [TE-14.6: gRIBI Scaling - all scenarios but with minimal scaling parameters](gribi_full_scale_down)
+        * [TE-14.7: gRIBI Scaling - full scale setup, target T3](gribi_full_scale_t3)
         * [TE-15.1: gRIBI Compliance](gribigo_compliance_test)
         * [TE-16.1: basic encapsulation tests](basic_encap_test)
         * [TE-16.2: encapsulation FRR scenarios](encap_frr)
