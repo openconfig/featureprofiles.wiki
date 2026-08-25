@@ -270,6 +270,7 @@
         * [RT-7.9: BGP ECMP for iBGP with IS-IS protocol nexthop](multipath_bgp_ecmp_protocol_nexthop)
         * [RT-7.10: Routing policy statement insertion and removal](statement_insertion_removal)
         * [RT-7.11: BGP Policy - Import/Export Policy Action Using Multiple Criteria](import_export_multi_test)
+        * [RT-7.12: BGP Drain using Route Policy](bgp_drain_policy_test)
         * [RT-7.51: BGP Auto-Generated Link-Bandwidth Community](auto_link_bandwidth_test)
         * [RT-8: Singleton with breakouts](singleton_with_breakouts)
         * [RT-10.1: Default Route Generation based on 192.0.0.0/8 Presence](policy_advertise_aggregate_test)
