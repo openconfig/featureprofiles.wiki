@@ -304,6 +304,7 @@
         * [TE-3.6: ACK in the Presence of Other Routes](ack_in_presence_other_routes)
         * [TE-3.7: Base Hierarchical NHG Update](base_hierarchical_nhg_update)
         * [TE-3.8: gRIBI Tunnel Recursion over Multi-Level LPM Underlays](hierarchical_tunnel_recursion_test)
+        * [TE-3.9: gRIBI AFT Operations Ordering](aft_operations_ordering_test)
         * [TE-3.31: Hierarchical weight resolution with PBF](hierarchical_weight_resolution_pbf_test)
         * [TE-4.1: Base Leader Election](base_leader_election_test)
         * [TE-4.2: Persistence Mode](persistence_mode_test)
