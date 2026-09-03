@@ -31,7 +31,7 @@
         * [BMP-2.8: BMP Post Policy Test](bmp_post_policy_test)
         * [bootz: General bootz bootstrap tests](bootz)
         * [Certz-1: gNSI Client Certificate Tests](client_certificates)
-        * [CERTZ-2: Server Certificate](server_certificates)
+        * [Certz-2: Server Certificate](server_certificates)
         * [Certz-3: Server Certificate Rotation](server_certificate_rotation)
         * [Certz-4: Trust Bundle](trust_bundle)
         * [Certz-5: Trust Bundle Rotation](trust_bundle_rotation)
