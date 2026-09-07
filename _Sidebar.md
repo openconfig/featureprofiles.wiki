@@ -277,6 +277,7 @@
         * [RT-10.1: Default Route Generation based on 192.0.0.0/8 Presence](policy_advertise_aggregate_test)
         * [RT-10.2: Non-default Route Generation based on 192.168.2.2/32 Presence in ISIS](generate_route)
         * [RT-14.2: GRIBI Route Test](gribi_route_test)
+        * [RT-14.3: Soft Drain vs. Hard Drain Convergence Verification](soft_drain_convergence_test)
         * [SEC-3.1: Authentication](tls_authentication_over_grpc_test)
         * [SFLOW-1: sFlow Configuration and Sampling](sflow_base_test)
         * [SR-1.1: Transit forwarding to Node-SID via ISIS](isis_node_sid_forward)
