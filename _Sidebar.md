@@ -299,6 +299,7 @@
         * [TE-1.1: Static ARP](static_arp_test)
         * [TE-1.2: My Station MAC](my_station_mac_test)
         * [TE-1.7: gNMI Interface Config Change Impacting gRIBI NextHop](gnmi_intf_config_impacts_gribi_nh_test)
+        * [TE-1.21: gRIBI Tunnel Fallback to Native Routing](fallback_to_native_routing_test)
         * [TE-2.1: gRIBI IPv4 Entry](ipv4_entry_test)
         * [TE-2.2: gRIBI IPv4 Entry With Aggregate Ports](ipv4_entry_with_aggregate_ports_test)
         * [TE-3.1: Base Hierarchical Route Installation](base_hierarchical_route_installation_test)
