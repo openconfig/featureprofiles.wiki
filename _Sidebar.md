@@ -261,6 +261,7 @@
         * [RT-5.14: Aggregate Subinterface in Default and Non-default Network Instance](aggregate_subinterface_test)
         * [RT-5.15: LACP Fallback Support](lacp_fallback_test)
         * [RT-5.16: LACP Member Linecard Reboot](lacp_member_reboot_test)
+        * [RT-5.17: Physical Interface Drain via Admin Down](interface_admin_drain_test)
         * [RT-5.19: LAG Member-Link Drain](aggregate_member_link_drain_test)
         * [RT-6.1: Core LLDP TLV Population](core_lldp_tlv_population_test)
         * [RT-7.1: BGP default policies](default_policies_test)
