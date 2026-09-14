@@ -304,6 +304,7 @@
         * [TE-1.22: Traffic Blackhole on gRIBI Invalid Next-Hop (Strict FIB Precedence)](strict_fib_precedence_blackhole_test)
         * [TE-2.1: gRIBI IPv4 Entry](ipv4_entry_test)
         * [TE-2.2: gRIBI IPv4 Entry With Aggregate Ports](ipv4_entry_with_aggregate_ports_test)
+        * [TE-2.3: gRIBI IPv6 Entry with Prefix Length > 64](ipv6_entry_test)
         * [TE-3.1: Base Hierarchical Route Installation](base_hierarchical_route_installation_test)
         * [TE-3.2: Traffic Balancing According to Weights](weighted_balancing_test)
         * [TE-3.3: Hierarchical weight resolution](hierarchical_weight_resolution_test)
