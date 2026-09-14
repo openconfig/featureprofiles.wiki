@@ -283,6 +283,7 @@
         * [RT-14.3: Soft Drain vs. Hard Drain Convergence Verification](soft_drain_convergence_test)
         * [SEC-3.1: Authentication](tls_authentication_over_grpc_test)
         * [SFLOW-1: sFlow Configuration and Sampling](sflow_base_test)
+        * [SFLOW-2: sFlow Egress Sampling Configuration and Verification](sflow_egress_test)
         * [SR-1.1: Transit forwarding to Node-SID via ISIS](isis_node_sid_forward)
         * [SR-1.2: Egress Node Forwarding for MPLS traffic with Explicit Null label](srte_egress_node_forwarding)
         * [Storage-1.1: Storage File System Check](storage)
