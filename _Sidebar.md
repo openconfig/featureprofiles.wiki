@@ -376,6 +376,7 @@
         * [TRANSCEIVER-12.2: Telemetry: 400ZR_PLUS Transceiver Supply Voltage streaming.](zrp_supply_voltage_test)
         * [TRANSCEIVER-13.1: Configuration: 400ZR Transceiver Low Power Mode Setting.](zr_low_power_mode_test)
         * [TRANSCEIVER-13.2: Configuration: 400ZR_PLUS Transceiver Low Power Mode Setting.](zrp_low_power_mode_test)
+        * [TRANSCEIVER-20.1: Client Optics DOM Telemetry, Instant, Threshold, and Miscellaneous Static Info](client_optics_dom_telemetry_test)
         * [TRANSCEIVER-101: Telemetry: ZR platform OC paths streaming.](zr_800_platform_paths_test)
         * [TRANSCEIVER-102: Telemetry: ZR terminal-device OC paths streaming.](zr_800_terminal_device_paths_test)
         * [TRANSCEIVER-103: Telemetry: ZR Plus platform OC paths streaming.](zrp_800_platform_paths_test)
