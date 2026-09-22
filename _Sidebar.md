@@ -300,6 +300,7 @@
         * [System-1.5: System software-version test](system_software_version)
         * [TE-1.1: Static ARP](static_arp_test)
         * [TE-1.2: My Station MAC](my_station_mac_test)
+        * [TE-1.4: gRIBI Recursive Route Resolution under Routing Protocol Churn](recursive_route_resolution_protocol_churn_test)
         * [TE-1.7: gNMI Interface Config Change Impacting gRIBI NextHop](gnmi_intf_config_impacts_gribi_nh_test)
         * [TE-1.21: gRIBI Tunnel Fallback to Native Routing](fallback_to_native_routing_test)
         * [TE-1.22: Traffic Blackhole on gRIBI Invalid Next-Hop (Strict FIB Precedence)](strict_fib_precedence_blackhole_test)
