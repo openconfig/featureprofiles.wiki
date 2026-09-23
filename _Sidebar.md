@@ -224,6 +224,7 @@
         * [RT-1.102: DUT eBGP FNTs coverage for new L3VPN params](bgp_vrf_l3vpn_parameters)
         * [RT-1.103: DUT iBGP passive listener FNT with common router id](bgp_dynamic_neighbors)
         * [RT-1.106: BGP RT Membership Constraints (RFC 4684)](bgp_rt_membership)
+        * [RT-1.107: BGP FIB Isolation and Peer Soft Drain](bgp_fib_isolation_and_drain_test)
         * [RT-1.108: Two-Tier BGP Route Propagation and Attribute Transparency](bgp_two_tier_route_propagation_test)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
