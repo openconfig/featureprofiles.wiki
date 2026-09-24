@@ -115,7 +115,7 @@
         * [gNOI-7.1: BootConfig](bootconfig)
         * [gNPSI-1: Sampling and Subscription Check](sampling_test)
         * [HA-1.0: Telemetry: Firewall High Availability.](telemetry_high_availability_test)
-        * [Hashing: Dataplane Hashing with Physical/Software Loopbacks](hashing_test)
+        * [Hashing: Dataplane Hashing with Physical Loopbacks](hashing_test)
         * [Health-1.1: Generic Health Check](system_generic_health_check)
         * [Health-1.2: Healthz component status paths](status)
         * [INT-1.1: Interface Performance](dev_thruput)
