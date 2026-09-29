@@ -340,6 +340,7 @@
         * [TE-11.1: Backup NHG: Single NH](backup_nhg_single_nh_test)
         * [TE-11.2: Backup NHG: Multiple NH](backup_nhg_multiple_nh_test)
         * [TE-11.3: Backup NHG: Actions](backup_nhg_action)
+        * [TE-11.4: gRIBI BACKUP_ACTIVATE Hardware Convergence & FIB ACK Verification](backup_nhg_trigger_test)
         * [TE-11.21: Backup NHG: Multiple NH with PBF](backup_nhg_multiple_nh_pbf_test)
         * [TE-11.31: Backup NHG: Actions with PBF](backup_nhg_action_pbf)
         * [TE-13.1: gRIBI route ADD during Failover](route_addition_during_failover_test)
