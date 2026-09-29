@@ -243,6 +243,7 @@
         * [RT-2.16: IS-IS Graceful Restart Helper](graceful_restart)
         * [RT-2.17: IS-IS scale test](isis_scale_test)
         * [RT-2.18: IS-IS Multi-adjacencies scale test](isis_scale_multi_adjacency_test)
+        * [RT-2.19: IS-IS Suppress Interface Reachability](isis_suppress_interface_reachability_test)
         * [RT-3.1: Policy based VRF selection](base_vrf_selection)
         * [RT-3.2: Multiple <Protocol, DSCP> Rules for VRF Selection](protocol_dscp_rules_for_vrf_selection_test)
         * [RT-3.4: VRF Selection Policy Hardware Programming with Linecard and Supervisor Resiliency](vrf_selection_resiliency_test)
