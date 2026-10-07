@@ -122,6 +122,7 @@
         * [IPSEC-1.1: IPSec with MACSec over aggregated links.](ipsec_base)
         * [IPSEC-1.2: IPSec Scaling with MACSec over aggregated links.](ipsec_scale)
         * [IPSEC-1.3: IPSec Packet-Order with MACSec over aggregated links.](ipsec_packetorder)
+        * [LB-1.1: wECMP Hashing Polarization Detection](polarization_ipv4)
         * [MGT-1: Management HA solution test](management_ha_test)
         * [MPLS-1.1: MPLS label blocks using ISIS](label_block)
         * [MPLS-1.2: MPLS Traffic Class Marking](mpls_tc)
