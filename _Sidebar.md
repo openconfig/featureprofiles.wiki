@@ -229,6 +229,7 @@
         * [RT-1.108: Two-Tier BGP Route Propagation and Attribute Transparency](bgp_two_tier_route_propagation_test)
         * [RT-1.109: BGP Streaming Telemetry and Operational State Verification](bgp_streaming_telemetry_test)
         * [RT-1.110: Single-Hop BFD over eBGP Subinterfaces](bgp_single_hop_bfd_test)
+        * [RT-1.111: BGP Autonomous System Confederations (RFC 5065)](bgp_confederation_test)
         * [RT-2.1: Base IS-IS Process and Adjacencies](base_adjacencies_test)
         * [RT-2.2: IS-IS LSP Updates](lsp_updates_test)
         * [RT-2.6: IS-IS Hello-Padding  enabled at interface level](isis_interface_hello_padding_enable_test)
