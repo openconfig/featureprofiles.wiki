@@ -397,6 +397,7 @@
         * [TRANSCEIVER-106: Telemetry: ZR terminal-device OC paths streaming.](zr_400_terminal_device_paths_test)
         * [TRANSCEIVER-107: Telemetry: ZR Plus platform OC paths streaming.](zrp_400_platform_paths_test)
         * [TRANSCEIVER-108: Telemetry: ZR Plus terminal-device OC paths streaming.](zrp_400_terminal_device_paths_test)
+        * [TRANSCEIVER-109: 400ZR / 800ZR Operational Mode Transition and Inventory Persistence](zr_800_operational_mode_inventory_recovery_test)
         * [TUN-1.3: Interface based IPv4 GRE Encapsulation](tunnel_interface_based_ipv4_gre_encapsulation_test)
         * [TUN-1.4: Interface based IPv6 GRE Encapsulation](tunnel_interface_based_ipv6_gre_encapsulation_test)
         * [TUN-1.6: Tunnel End Point Resize for Ecapsulation - Interface Based GRE Tunnel](tunnel_interface_based_resize_test)
