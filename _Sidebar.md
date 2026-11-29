@@ -62,6 +62,7 @@
         * [DP-1.16: Ingress traffic classification and rewrite](ingress_traffic_classification_and_rewrite_test)
         * [DP-1.17: DSCP Transparency with ECN](dscp_transparency_test)
         * [DP-1.19: Egress traffic DSCP rewrite](egress_traffic_classification_and_rewrite_test)
+        * [DP-1.20: QoS ECN negative feature config](qos_ecn_negative_config_test)
         * [DP-2.2: QoS scheduler with 1 rate 2 color policer, classifying on next-hop group](ingress_police_nhg)
         * [DP-2.4: Police traffic on input matching all packets using 1 rate, 2 color marker](ingress_police_default)
         * [DP-2.5: Police traffic on input matching all packets using 2 rate, 3 color marker](ingress_police_two_rate_three_color)
