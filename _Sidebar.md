@@ -319,6 +319,7 @@
         * [TE-1.7: gNMI Interface Config Change Impacting gRIBI NextHop](gnmi_intf_config_impacts_gribi_nh_test)
         * [TE-1.21: gRIBI Tunnel Fallback to Native Routing](fallback_to_native_routing_test)
         * [TE-1.22: Traffic Blackhole on gRIBI Invalid Next-Hop (Strict FIB Precedence)](strict_fib_precedence_blackhole_test)
+        * [TE-1.23: gRIBI Tunnel Programming over Active BGP](gribi_tunnel_over_active_bgp_test)
         * [TE-2.1: gRIBI IPv4 Entry](ipv4_entry_test)
         * [TE-2.2: gRIBI IPv4 Entry With Aggregate Ports](ipv4_entry_with_aggregate_ports_test)
         * [TE-2.3: gRIBI IPv6 Entry with Prefix Length > 64](ipv6_entry_test)
