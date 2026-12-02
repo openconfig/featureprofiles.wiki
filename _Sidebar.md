@@ -332,6 +332,7 @@
         * [TE-3.8: gRIBI Tunnel Recursion over Multi-Level LPM Underlays](hierarchical_tunnel_recursion_test)
         * [TE-3.9: gRIBI AFT Operations Ordering](aft_operations_ordering_test)
         * [TE-3.10: gRIBI WCMP Group Resizing and Weight Changes](dynamic_wcmp_group_resizing_test)
+        * [TE-3.11: gRIBI Next-Hop Weight Adjustment and Soft Drain](gribi_nh_soft_drain_test)
         * [TE-3.31: Hierarchical weight resolution with PBF](hierarchical_weight_resolution_pbf_test)
         * [TE-4.1: Base Leader Election](base_leader_election_test)
         * [TE-4.2: Persistence Mode](persistence_mode_test)
