@@ -115,6 +115,7 @@
         * [gNOI-5.1: Ping Test](ping_test)
         * [gNOI-5.2: Traceroute Test](traceroute_test)
         * [gNOI-5.3: Copying Debug Files](copying_debug_files_test)
+        * [gNOI-5.4: gNOI File Put and Stat Protocol Conformance](gnoi_file_conformance_test)
         * [gNOI-6.1: Factory Reset](factory_reset_test)
         * [gNOI-7.1: BootConfig](bootconfig)
         * [gNPSI-1: Sampling and Subscription Check](sampling_test)
