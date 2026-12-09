@@ -202,7 +202,6 @@
         * [RT-1.15: BGP Addpath on scale with and without routing policy](addpath_scale)
         * [RT-1.19: BGP 2-Byte and 4-Byte ASN support](bgp_2byte_4byte_asn)
         * [RT-1.21: BGP TCP MSS and PMTUD](bgp_tcp_mss_path_mtu)
-        * [RT-1.22: BGP TCP MSS](bgp_tcp_mss)
         * [RT-1.23: BGP AFI SAFI OC DEFAULTS](bgp_afi_safi_defaults)
         * [RT-1.24: BGP 2-Byte and 4-Byte ASN support with policy](bgp_2byte_4byte_asn_policy_test)
         * [RT-1.25: Management network-instance default static route](static_route_test)
