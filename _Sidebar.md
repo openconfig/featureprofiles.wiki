@@ -119,6 +119,7 @@
         * [gNOI-6.1: Factory Reset](factory_reset_test)
         * [gNOI-7.1: BootConfig](bootconfig)
         * [gNPSI-1: Sampling and Subscription Check](sampling_test)
+        * [gNPSI-2: gNPSI Packet Sampling for Tunneled Traffic](tunneled_sampling_test)
         * [HA-1.0: Telemetry: Firewall High Availability.](telemetry_high_availability_test)
         * [Hashing-1.0: Dataplane Hashing with Physical Loopbacks](hashing_test)
         * [Health-1.1: Generic Health Check](system_generic_health_check)
