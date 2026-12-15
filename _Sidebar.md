@@ -107,6 +107,7 @@
         * [gNOI-2.1: Packet-based Link Qualification on 100G links](packet_link_qualification_100g_test)
         * [gNOI-2.2: Packet-based Link Qualification on 400G links](packet_link_qualification_400g_test)
         * [gNOI-2.3: Packet-based Link Qualification on 800G links](packet_link_qualification_800g_test)
+        * [gNOI-2.4: Concurrent Packet-based Link Qualification on two 100G links](packet_link_qualification_test)
         * [gNOI-3.1: Complete Chassis Reboot](complete_chassis_reboot)
         * [gNOI-3.2: Per-Component Reboot](per_component_reboot_test)
         * [gNOI-3.3: Supervisor Switchover](supervisor_switchover_test)
