@@ -156,6 +156,7 @@
         * [P4RT-5.1: Traceroute: PacketIn](traceroute_packetin_test)
         * [P4RT-5.2: Traceroute Packetout](traceroute_packetout_test)
         * [P4RT-5.3: Traceroute: PacketIn With VRF Selection](traceroute_packetin_with_vrf_selection_test)
+        * [P4RT-5.4: Traceroute: PacketIn Egress Port Validation over ECMP and LAG](traceroute_packetin_ecmp_lag_test)
         * [P4RT-6.1: Required Packet I/O rate: Performance](performance_test)
         * [P4RT-7.1: LLDP: PacketIn](lldp_packetin_test)
         * [P4RT-7.2: LLDP: PacketOut](lldp_packetout_test)
