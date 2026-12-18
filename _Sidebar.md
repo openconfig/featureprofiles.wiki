@@ -102,6 +102,7 @@
         * [gNMI-1.28: Telemetry: Interface openconfig validation.](telemetry_interfaces_test)
         * [gNMI-1.29: Pipeline Counters Drops Test](pipeline_counters_drop_test)
         * [gNMI-1.30: gNMI Telemetry Performance under Dynamic Control Plane Churn](telemetry_under_churn_test)
+        * [gNMI-1.31: Telemetry: Host/ASIC KP4 FEC Uncorrectable Blocks](telemetry_kp4_fec_uncorrectable_blocks_test)
         * [gNMI-2: gnmi_subscriptionlist_test](gnmi_subscriptionlist_test)
         * [gNMI-3: union_replace](union_replace_test)
         * [gNOI-2.1: Packet-based Link Qualification on 100G links](packet_link_qualification_100g_test)
